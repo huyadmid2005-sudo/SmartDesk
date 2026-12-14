@@ -1,0 +1,10 @@
+[
+{"articleId":"wifi","title":"Khắc phục lỗi kết nối Wi-Fi","scope":"COMPANY","file":"wifi.md"},
+{"articleId":"password","title":"Đặt lại mật khẩu tài khoản","scope":"COMPANY","file":"password.md"},
+{"articleId":"printer","title":"Xử lý lỗi máy in","scope":"COMPANY","file":"printer.md"},
+{"articleId":"leave","title":"Hướng dẫn gửi yêu cầu nghỉ phép","scope":"COMPANY","file":"leave.md"},
+{"articleId":"expense","title":"Hướng dẫn thanh toán chi phí","scope":"COMPANY","file":"expense.md"},
+{"articleId":"meeting","title":"Đặt phòng họp","scope":"COMPANY","file":"meeting.md"},
+{"articleId":"payroll","title":"Quy trình kiểm tra bảng lương nội bộ","scope":"DEPARTMENT","departmentId":2,"file":"payroll.md"},
+{"articleId":"network-admin","title":"Quy trình xử lý sự cố mạng nội bộ IT","scope":"SUPPORT","departmentId":1,"file":"network-admin.md"}
+]

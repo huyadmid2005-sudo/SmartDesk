@@ -1,0 +1,171 @@
+{
+  "note": "Synthetic benchmark, one relevant article per query; fixed denominator 3; not a production quality measure",
+  "cases": [
+    {
+      "query": "wifi internet",
+      "expected": "wifi",
+      "retrieved": [],
+      "rank": 0,
+      "precisionAt3": 0.0,
+      "recallAt3": 0,
+      "reciprocalRank": 0,
+      "latencyMs": 0.32
+    },
+    {
+      "query": "laptop không truy cập mạng",
+      "expected": "wifi",
+      "retrieved": [
+        "wifi",
+        "printer",
+        "password"
+      ],
+      "rank": 1,
+      "precisionAt3": 0.3333333333333333,
+      "recallAt3": 1,
+      "reciprocalRank": 1.0,
+      "latencyMs": 0.23
+    },
+    {
+      "query": "quên mật khẩu",
+      "expected": "password",
+      "retrieved": [
+        "password",
+        "wifi"
+      ],
+      "rank": 1,
+      "precisionAt3": 0.3333333333333333,
+      "recallAt3": 1,
+      "reciprocalRank": 1.0,
+      "latencyMs": 0.188
+    },
+    {
+      "query": "khôi phục tài khoản",
+      "expected": "password",
+      "retrieved": [
+        "expense",
+        "wifi",
+        "password"
+      ],
+      "rank": 3,
+      "precisionAt3": 0.3333333333333333,
+      "recallAt3": 1,
+      "reciprocalRank": 0.3333333333333333,
+      "latencyMs": 0.454
+    },
+    {
+      "query": "máy in kẹt giấy",
+      "expected": "printer",
+      "retrieved": [
+        "printer"
+      ],
+      "rank": 1,
+      "precisionAt3": 0.3333333333333333,
+      "recallAt3": 1,
+      "reciprocalRank": 1.0,
+      "latencyMs": 0.205
+    },
+    {
+      "query": "printer không in",
+      "expected": "printer",
+      "retrieved": [
+        "wifi",
+        "printer",
+        "password"
+      ],
+      "rank": 2,
+      "precisionAt3": 0.3333333333333333,
+      "recallAt3": 1,
+      "reciprocalRank": 0.5,
+      "latencyMs": 0.179
+    },
+    {
+      "query": "xin nghỉ phép",
+      "expected": "leave",
+      "retrieved": [
+        "leave",
+        "meeting"
+      ],
+      "rank": 1,
+      "precisionAt3": 0.3333333333333333,
+      "recallAt3": 1,
+      "reciprocalRank": 1.0,
+      "latencyMs": 0.16
+    },
+    {
+      "query": "nghỉ việc riêng một ngày",
+      "expected": "leave",
+      "retrieved": [
+        "leave",
+        "meeting",
+        "wifi"
+      ],
+      "rank": 1,
+      "precisionAt3": 0.3333333333333333,
+      "recallAt3": 1,
+      "reciprocalRank": 1.0,
+      "latencyMs": 0.224
+    },
+    {
+      "query": "thanh toán chi phí",
+      "expected": "expense",
+      "retrieved": [
+        "expense",
+        "leave",
+        "meeting"
+      ],
+      "rank": 1,
+      "precisionAt3": 0.3333333333333333,
+      "recallAt3": 1,
+      "reciprocalRank": 1.0,
+      "latencyMs": 0.167
+    },
+    {
+      "query": "hoàn ứng khoản chi",
+      "expected": "expense",
+      "retrieved": [
+        "expense",
+        "password",
+        "wifi"
+      ],
+      "rank": 1,
+      "precisionAt3": 0.3333333333333333,
+      "recallAt3": 1,
+      "reciprocalRank": 1.0,
+      "latencyMs": 0.164
+    },
+    {
+      "query": "đặt phòng họp",
+      "expected": "meeting",
+      "retrieved": [
+        "meeting",
+        "leave",
+        "expense"
+      ],
+      "rank": 1,
+      "precisionAt3": 0.3333333333333333,
+      "recallAt3": 1,
+      "reciprocalRank": 1.0,
+      "latencyMs": 0.308
+    },
+    {
+      "query": "đăng ký địa điểm cuộc họp",
+      "expected": "meeting",
+      "retrieved": [
+        "meeting",
+        "printer",
+        "expense"
+      ],
+      "rank": 1,
+      "precisionAt3": 0.3333333333333333,
+      "recallAt3": 1,
+      "reciprocalRank": 1.0,
+      "latencyMs": 0.31
+    }
+  ],
+  "summary": {
+    "precisionAt3": 0.3055555555555555,
+    "recallAt3": 0.9166666666666666,
+    "reciprocalRank": 0.8194444444444445,
+    "latencyMs": 0.24241666666666664
+  }
+}

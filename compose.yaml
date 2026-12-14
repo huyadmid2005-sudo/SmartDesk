@@ -1,0 +1,103 @@
+name: smartdesk
+services:
+  mysql:
+    image: mysql:8.0
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_0900_ai_ci
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?set MYSQL_ROOT_PASSWORD}
+      MYSQL_DATABASE: smartdesk_db
+      MYSQL_USER: smartdesk
+      MYSQL_PASSWORD: ${DB_PASSWORD:?set DB_PASSWORD}
+    volumes:
+      - mysql-data:/var/lib/mysql
+      - ./database:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: [CMD-SHELL, 'mysql -h 127.0.0.1 -u smartdesk -p"$$MYSQL_PASSWORD" smartdesk_db -e "SELECT 1 FROM departments LIMIT 1" >/dev/null 2>&1']
+      interval: 10s
+      timeout: 5s
+      retries: 30
+    restart: unless-stopped
+  ai-service:
+    build: ./ai-service
+    environment:
+      AI_SERVICE_TOKEN: ${AI_SERVICE_TOKEN:?set AI_SERVICE_TOKEN}
+      AI_REQUESTS_PER_MINUTE: ${AI_REQUESTS_PER_MINUTE:-120}
+      AI_EMBEDDING: hash
+      AI_VECTOR_BACKEND: local
+      AI_CHAT_MODE: ${AI_CHAT_MODE:-extractive}
+      AI_SUMMARY_MODE: ${AI_SUMMARY_MODE:-extractive}
+      AI_OLLAMA_URL: http://ollama:11434
+      AI_OLLAMA_MODEL: qwen2.5:3b
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health',timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+    restart: unless-stopped
+  backend:
+    build: ./backend
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:mysql://mysql:3306/smartdesk_db?connectionTimeZone=UTC&forceConnectionTimeZoneToSession=true
+      SPRING_DATASOURCE_USERNAME: smartdesk
+      SPRING_DATASOURCE_PASSWORD: ${DB_PASSWORD:?set DB_PASSWORD}
+      DB_USERNAME: smartdesk
+      DB_PASSWORD: ${DB_PASSWORD:?set DB_PASSWORD}
+      SPRING_JPA_HIBERNATE_DDL_AUTO: none
+      JWT_SECRET: ${JWT_SECRET:?set JWT_SECRET}
+      AI_SERVICE_URL: http://ai-service:8000
+      AI_SERVICE_TOKEN: ${AI_SERVICE_TOKEN:?set AI_SERVICE_TOKEN}
+      UPLOAD_DIR: /app/uploads
+      APP_COOKIE_SECURE: 'false'
+      SPRING_PROFILES_ACTIVE: dev
+      TZ: UTC
+      MAIL_HOST: ${MAIL_HOST:-localhost}
+      MAIL_PORT: ${MAIL_PORT:-587}
+      MAIL_USERNAME: ${MAIL_USERNAME:-}
+      MAIL_PASSWORD: ${MAIL_PASSWORD:-}
+      DEV_INIT_ACCOUNTS: ${DEV_INIT_ACCOUNTS:-false}
+      DEV_PASSWORD: ${DEV_PASSWORD:-}
+    ports:
+      - '127.0.0.1:8080:8080'
+    healthcheck:
+      test: [CMD, java, '-Xmx32m', '-cp', '/app', Healthcheck]
+      interval: 15s
+      timeout: 8s
+      retries: 20
+      start_period: 45s
+    volumes:
+      - uploads:/app/uploads
+    depends_on:
+      mysql:
+        condition: service_healthy
+      ai-service:
+        condition: service_started
+    restart: unless-stopped
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        NEXT_PUBLIC_API_URL: http://localhost:8080/api/v1
+        NEXT_PUBLIC_DEMO_MODE: "true"
+    ports:
+      - '127.0.0.1:3000:3000'
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: [CMD, node, -e, "fetch('http://127.0.0.1:3000/login').then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))"]
+      interval: 15s
+      timeout: 8s
+      retries: 10
+    restart: unless-stopped
+  ollama:
+    image: ollama/ollama:latest
+    profiles: [llm]
+    volumes:
+      - ollama-models:/root/.ollama
+    restart: unless-stopped
+volumes:
+  mysql-data:
+  uploads:
+  ollama-models:

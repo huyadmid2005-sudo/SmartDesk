@@ -1,0 +1,25 @@
+SET NAMES utf8mb4 COLLATE utf8mb4_0900_ai_ci;
+-- Run once after smartdesk_schema.sql on a fresh database.
+USE smartdesk_db;
+START TRANSACTION;
+INSERT INTO departments(id,code,name,is_support) VALUES (1,'IT','Công nghệ thông tin',TRUE),(2,'HR','Nhân sự',TRUE),(3,'FIN','Kế toán',TRUE),(4,'ADMIN','Hành chính',TRUE),(5,'SALES','Kinh doanh',FALSE);
+INSERT INTO roles(id,code,name) VALUES (1,'EMPLOYEE','Nhân viên'),(2,'SUPPORT_AGENT','Nhân viên hỗ trợ'),(3,'SUPPORT_MANAGER','Trưởng bộ phận hỗ trợ'),(4,'DIRECTOR','Ban lãnh đạo'),(5,'ADMIN','Quản trị viên');
+INSERT INTO permissions(code,name) VALUES
+('USER_VIEW','Xem người dùng'),('USER_CREATE','Thêm người dùng'),('USER_UPDATE','Sửa người dùng'),('USER_DISABLE','Ngừng hoạt động tài khoản'),('ROLE_MANAGE','Quản lý vai trò'),('PERMISSION_MANAGE','Quản lý quyền'),('DEPARTMENT_MANAGE','Quản lý phòng ban'),('SUPPORT_GROUP_MANAGE','Quản lý nhóm'),('CATEGORY_MANAGE','Quản lý danh mục'),('REQUEST_TYPE_MANAGE','Quản lý loại yêu cầu'),('TICKET_CREATE','Tạo yêu cầu'),('TICKET_VIEW_OWN','Xem yêu cầu của mình'),('TICKET_VIEW_DEPARTMENT','Xem yêu cầu thuộc phạm vi'),('TICKET_UPDATE_OWN','Sửa yêu cầu của mình'),('TICKET_CANCEL','Hủy yêu cầu'),('TICKET_ASSIGN','Phân công'),('TICKET_REASSIGN','Phân công lại'),('TICKET_TRANSFER','Chuyển bộ phận'),('TICKET_ACCEPT','Tiếp nhận'),('TICKET_PROCESS','Xử lý'),('TICKET_CHANGE_PRIORITY','Đổi ưu tiên'),('TICKET_REQUEST_INFO','Yêu cầu bổ sung'),('TICKET_PROVIDE_INFO','Bổ sung thông tin'),('TICKET_COMMENT','Phản hồi'),('TICKET_INTERNAL_NOTE','Ghi chú nội bộ'),('TICKET_RESOLVE','Hoàn thành xử lý'),('TICKET_CLOSE','Đóng yêu cầu'),('TICKET_REOPEN','Mở lại'),('TICKET_RATE','Đánh giá'),('TICKET_VIEW_HISTORY','Xem lịch sử'),('REPORT_VIEW_DEPARTMENT','Báo cáo bộ phận'),('REPORT_VIEW_ALL','Báo cáo toàn doanh nghiệp'),('SYSTEM_CONFIG','Cấu hình'),('AUDIT_VIEW','Xem nhật ký');
+INSERT INTO role_permissions SELECT 1,id FROM permissions WHERE code IN ('TICKET_CREATE','TICKET_VIEW_OWN','TICKET_UPDATE_OWN','TICKET_CANCEL','TICKET_PROVIDE_INFO','TICKET_COMMENT','TICKET_CLOSE','TICKET_REOPEN','TICKET_RATE','TICKET_VIEW_HISTORY');
+INSERT INTO role_permissions SELECT 2,id FROM permissions WHERE code IN ('TICKET_VIEW_DEPARTMENT','TICKET_ACCEPT','TICKET_PROCESS','TICKET_CHANGE_PRIORITY','TICKET_REQUEST_INFO','TICKET_INTERNAL_NOTE','TICKET_RESOLVE');
+INSERT INTO role_permissions SELECT 3,id FROM permissions WHERE code IN ('TICKET_VIEW_DEPARTMENT','TICKET_ASSIGN','TICKET_REASSIGN','TICKET_TRANSFER','TICKET_CHANGE_PRIORITY','TICKET_INTERNAL_NOTE','REPORT_VIEW_DEPARTMENT');
+INSERT INTO role_permissions SELECT 4,id FROM permissions WHERE code IN ('REPORT_VIEW_DEPARTMENT','REPORT_VIEW_ALL');
+INSERT INTO role_permissions SELECT 5,id FROM permissions WHERE code IN ('USER_VIEW','USER_CREATE','USER_UPDATE','USER_DISABLE','ROLE_MANAGE','PERMISSION_MANAGE','DEPARTMENT_MANAGE','SUPPORT_GROUP_MANAGE','CATEGORY_MANAGE','REQUEST_TYPE_MANAGE','SYSTEM_CONFIG','AUDIT_VIEW');
+INSERT INTO priorities(id,code,name,sort_order) VALUES (1,'LOW','Thấp',1),(2,'MEDIUM','Trung bình',2),(3,'HIGH','Cao',3),(4,'CRITICAL','Khẩn cấp',4);
+INSERT INTO support_groups(id,department_id,name) VALUES (1,1,'Hỗ trợ IT'),(2,2,'Hỗ trợ nhân sự'),(3,3,'Hỗ trợ kế toán'),(4,4,'Hỗ trợ hành chính');
+INSERT INTO categories(id,department_id,name) VALUES (1,1,'Phần cứng'),(2,1,'Phần mềm'),(3,1,'Mạng'),(4,1,'Tài khoản'),(5,2,'Tiền lương'),(6,2,'Bảo hiểm'),(7,2,'Nghỉ phép'),(8,3,'Thanh toán'),(9,3,'Công tác phí'),(10,4,'Văn phòng phẩm'),(11,4,'Cơ sở vật chất'),(12,4,'Phòng họp');
+INSERT INTO request_types(id,category_id,name) VALUES (1,1,'Máy tính bị lỗi'),(2,1,'Máy in bị lỗi'),(3,2,'Cài đặt phần mềm'),(4,2,'Lỗi phần mềm'),(5,3,'Không kết nối Internet'),(6,4,'Cấp mới tài khoản'),(7,4,'Đặt lại mật khẩu'),(8,5,'Thắc mắc bảng lương'),(9,6,'Tra cứu thông tin bảo hiểm'),(10,7,'Hỏi đáp chính sách nghỉ phép'),(11,8,'Hỗ trợ thanh toán chi phí'),(12,9,'Hỗ trợ quyết toán'),(13,10,'Cấp văn phòng phẩm'),(14,11,'Sửa chữa thiết bị'),(15,12,'Hỗ trợ đặt phòng họp');
+-- Sample accounts are deliberately pending, with no usable password.
+-- Backend activation must set a secure password hash before login is allowed.
+INSERT INTO users(id,employee_code,full_name,email,department_id) VALUES (1,'NV001','Nguyễn Văn An','employee@smartdesk.example',5),(2,'NV002','Trần Minh','agent@smartdesk.example',1),(3,'NV003','Nguyễn Hoàng','manager@smartdesk.example',1),(4,'NV004','Lê Thu Hà','director@smartdesk.example',5),(5,'NV005','Quản trị viên','admin@smartdesk.example',4);
+INSERT INTO user_roles VALUES (1,1),(2,1),(2,2),(3,1),(3,3),(4,1),(4,4),(5,1),(5,5);
+INSERT INTO support_group_members VALUES (1,2,'AGENT'),(1,3,'MANAGER');
+INSERT INTO tickets(id,requester_id,request_type_id,requested_priority_id,priority_id,title,description) VALUES (1,1,5,3,2,'Máy tính không kết nối Internet','Máy tính không truy cập được mạng nội bộ.'),(2,1,13,1,2,'Cấp văn phòng phẩm','Đề nghị cấp thêm giấy in.');
+INSERT INTO ticket_histories(ticket_id,actor_id,action,new_status,visibility) VALUES (1,1,'TICKET_CREATED','NEW','PUBLIC'),(2,1,'TICKET_CREATED','NEW','PUBLIC');
+COMMIT;

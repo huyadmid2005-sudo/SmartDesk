@@ -1,0 +1,42 @@
+{
+  "name": "smartdesk-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname localhost",
+    "build": "next build",
+    "start": "next start --hostname localhost",
+    "typecheck": "tsc --noEmit",
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui",
+    "test:e2e:report": "playwright show-report"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "dependencies": {
+    "next": "^16.0.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "antd": "^6.0.0",
+    "@ant-design/nextjs-registry": "^1.0.0",
+    "axios": "^1.0.0",
+    "@tanstack/react-query": "^5.0.0",
+    "lucide-react": "^0.468.0",
+    "react-hook-form": "^7.0.0",
+    "zod": "^4.0.0",
+    "@hookform/resolvers": "^5.0.0",
+    "recharts": "^3.0.0",
+    "dayjs": "^1.11.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tailwindcss": "^4.0.0",
+    "@tailwindcss/postcss": "^4.0.0",
+    "postcss": "^8.0.0",
+    "@playwright/test": "^1.51.1"
+  }
+}

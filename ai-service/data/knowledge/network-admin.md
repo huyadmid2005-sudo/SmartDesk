@@ -1,0 +1,1 @@
+Quy trình mẫu dành cho đội hỗ trợ IT: ghi nhận phạm vi mất kết nối mạng, kiểm tra cảnh báo hệ thống bằng tài khoản được cấp quyền, đối chiếu thay đổi gần nhất. Chuyển cấp nếu sự cố vượt phạm vi trách nhiệm. Không công khai cấu hình mạng hoặc thông tin xác thực trong phản hồi cho người gửi.

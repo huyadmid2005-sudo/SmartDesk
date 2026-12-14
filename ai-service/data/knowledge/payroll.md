@@ -1,0 +1,1 @@
+Quy trình mẫu dành cho Nhân sự: khi nhận thắc mắc bảng lương, xác minh danh tính người yêu cầu, đối chiếu kỳ lương và dữ liệu chấm công theo quyền hạn. Chỉ cung cấp thông tin lương của người được phép nhận. Ghi nhận kết quả kiểm tra trong hệ thống được phê duyệt.

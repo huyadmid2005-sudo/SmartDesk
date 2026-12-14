@@ -1,0 +1,1 @@
+Khi cần thanh toán chi phí hoặc quyết toán công tác phí, chuẩn bị chứng từ hợp lệ, thông tin khoản chi và phê duyệt liên quan. Gửi yêu cầu tới phòng Tài chính Kế toán. Không đính kèm dữ liệu tài chính nhạy cảm nếu chưa được phép.

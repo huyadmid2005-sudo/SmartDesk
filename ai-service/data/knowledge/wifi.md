@@ -1,0 +1,1 @@
+Nếu máy tính không kết nối được Wi-Fi hoặc Internet, kiểm tra chế độ máy bay và bật Wi-Fi. Chọn đúng mạng doanh nghiệp, thử ngắt kết nối và kết nối lại. Kiểm tra thiết bị khác có gặp sự cố tương tự không. Nếu vẫn mất mạng, gửi yêu cầu IT, ghi rõ vị trí, thời gian và thông báo lỗi. Không chia sẻ mật khẩu qua Ticket.

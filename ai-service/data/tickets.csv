@@ -1,0 +1,1501 @@
+title,description,requestTypeId,group,split
+máy tính không khởi động,Nhờ hỗ trợ tại phòng kinh doanh.,1,1-0,train
+máy tính không khởi động,Vấn đề phát sinh hôm nay.,1,1-0,train
+máy tính không khởi động,Xin hướng dẫn giúp tôi.,1,1-0,train
+máy tính không khởi động,Cần hỗ trợ trong giờ làm việc.,1,1-0,train
+máy tính không khởi động,Nhờ bộ phận phụ trách kiểm tra.,1,1-0,train
+máy tính không khởi động,Tôi gửi yêu cầu qua hệ thống.,1,1-0,train
+máy tính không khởi động,Mong nhận được hướng dẫn.,1,1-0,train
+máy tính không khởi động,Vui lòng hỗ trợ khi có thể.,1,1-0,train
+máy tính không khởi động,Nhân viên cần được hỗ trợ.,1,1-0,train
+máy tính không khởi động,Xin kiểm tra và phản hồi.,1,1-0,train
+laptop màn hình đen,Nhờ hỗ trợ tại phòng kinh doanh.,1,1-1,train
+laptop màn hình đen,Vấn đề phát sinh hôm nay.,1,1-1,train
+laptop màn hình đen,Xin hướng dẫn giúp tôi.,1,1-1,train
+laptop màn hình đen,Cần hỗ trợ trong giờ làm việc.,1,1-1,train
+laptop màn hình đen,Nhờ bộ phận phụ trách kiểm tra.,1,1-1,train
+laptop màn hình đen,Tôi gửi yêu cầu qua hệ thống.,1,1-1,train
+laptop màn hình đen,Mong nhận được hướng dẫn.,1,1-1,train
+laptop màn hình đen,Vui lòng hỗ trợ khi có thể.,1,1-1,train
+laptop màn hình đen,Nhân viên cần được hỗ trợ.,1,1-1,train
+laptop màn hình đen,Xin kiểm tra và phản hồi.,1,1-1,train
+PC tự tắt nguồn,Nhờ hỗ trợ tại phòng kinh doanh.,1,1-2,train
+PC tự tắt nguồn,Vấn đề phát sinh hôm nay.,1,1-2,train
+PC tự tắt nguồn,Xin hướng dẫn giúp tôi.,1,1-2,train
+PC tự tắt nguồn,Cần hỗ trợ trong giờ làm việc.,1,1-2,train
+PC tự tắt nguồn,Nhờ bộ phận phụ trách kiểm tra.,1,1-2,train
+PC tự tắt nguồn,Tôi gửi yêu cầu qua hệ thống.,1,1-2,train
+PC tự tắt nguồn,Mong nhận được hướng dẫn.,1,1-2,train
+PC tự tắt nguồn,Vui lòng hỗ trợ khi có thể.,1,1-2,train
+PC tự tắt nguồn,Nhân viên cần được hỗ trợ.,1,1-2,train
+PC tự tắt nguồn,Xin kiểm tra và phản hồi.,1,1-2,train
+máy tính treo cứng,Nhờ hỗ trợ tại phòng kinh doanh.,1,1-3,train
+máy tính treo cứng,Vấn đề phát sinh hôm nay.,1,1-3,train
+máy tính treo cứng,Xin hướng dẫn giúp tôi.,1,1-3,train
+máy tính treo cứng,Cần hỗ trợ trong giờ làm việc.,1,1-3,train
+máy tính treo cứng,Nhờ bộ phận phụ trách kiểm tra.,1,1-3,train
+máy tính treo cứng,Tôi gửi yêu cầu qua hệ thống.,1,1-3,train
+máy tính treo cứng,Mong nhận được hướng dẫn.,1,1-3,train
+máy tính treo cứng,Vui lòng hỗ trợ khi có thể.,1,1-3,train
+máy tính treo cứng,Nhân viên cần được hỗ trợ.,1,1-3,train
+máy tính treo cứng,Xin kiểm tra và phản hồi.,1,1-3,train
+laptop nóng bất thường,Nhờ hỗ trợ tại phòng kinh doanh.,1,1-4,train
+laptop nóng bất thường,Vấn đề phát sinh hôm nay.,1,1-4,train
+laptop nóng bất thường,Xin hướng dẫn giúp tôi.,1,1-4,train
+laptop nóng bất thường,Cần hỗ trợ trong giờ làm việc.,1,1-4,train
+laptop nóng bất thường,Nhờ bộ phận phụ trách kiểm tra.,1,1-4,train
+laptop nóng bất thường,Tôi gửi yêu cầu qua hệ thống.,1,1-4,train
+laptop nóng bất thường,Mong nhận được hướng dẫn.,1,1-4,train
+laptop nóng bất thường,Vui lòng hỗ trợ khi có thể.,1,1-4,train
+laptop nóng bất thường,Nhân viên cần được hỗ trợ.,1,1-4,train
+laptop nóng bất thường,Xin kiểm tra và phản hồi.,1,1-4,train
+máy tính báo lỗi ổ cứng,Nhờ hỗ trợ tại phòng kinh doanh.,1,1-5,train
+máy tính báo lỗi ổ cứng,Vấn đề phát sinh hôm nay.,1,1-5,train
+máy tính báo lỗi ổ cứng,Xin hướng dẫn giúp tôi.,1,1-5,train
+máy tính báo lỗi ổ cứng,Cần hỗ trợ trong giờ làm việc.,1,1-5,train
+máy tính báo lỗi ổ cứng,Nhờ bộ phận phụ trách kiểm tra.,1,1-5,train
+máy tính báo lỗi ổ cứng,Tôi gửi yêu cầu qua hệ thống.,1,1-5,train
+máy tính báo lỗi ổ cứng,Mong nhận được hướng dẫn.,1,1-5,train
+máy tính báo lỗi ổ cứng,Vui lòng hỗ trợ khi có thể.,1,1-5,train
+máy tính báo lỗi ổ cứng,Nhân viên cần được hỗ trợ.,1,1-5,train
+máy tính báo lỗi ổ cứng,Xin kiểm tra và phản hồi.,1,1-5,train
+máy tính không nhận bàn phím,Nhờ hỗ trợ tại phòng kinh doanh.,1,1-6,train
+máy tính không nhận bàn phím,Vấn đề phát sinh hôm nay.,1,1-6,train
+máy tính không nhận bàn phím,Xin hướng dẫn giúp tôi.,1,1-6,train
+máy tính không nhận bàn phím,Cần hỗ trợ trong giờ làm việc.,1,1-6,train
+máy tính không nhận bàn phím,Nhờ bộ phận phụ trách kiểm tra.,1,1-6,train
+máy tính không nhận bàn phím,Tôi gửi yêu cầu qua hệ thống.,1,1-6,train
+máy tính không nhận bàn phím,Mong nhận được hướng dẫn.,1,1-6,train
+máy tính không nhận bàn phím,Vui lòng hỗ trợ khi có thể.,1,1-6,train
+máy tính không nhận bàn phím,Nhân viên cần được hỗ trợ.,1,1-6,train
+máy tính không nhận bàn phím,Xin kiểm tra và phản hồi.,1,1-6,train
+máy tính màn hình xanh,Nhờ hỗ trợ tại phòng kinh doanh.,1,1-7,validation
+máy tính màn hình xanh,Vấn đề phát sinh hôm nay.,1,1-7,validation
+máy tính màn hình xanh,Xin hướng dẫn giúp tôi.,1,1-7,validation
+máy tính màn hình xanh,Cần hỗ trợ trong giờ làm việc.,1,1-7,validation
+máy tính màn hình xanh,Nhờ bộ phận phụ trách kiểm tra.,1,1-7,validation
+máy tính màn hình xanh,Tôi gửi yêu cầu qua hệ thống.,1,1-7,validation
+máy tính màn hình xanh,Mong nhận được hướng dẫn.,1,1-7,validation
+máy tính màn hình xanh,Vui lòng hỗ trợ khi có thể.,1,1-7,validation
+máy tính màn hình xanh,Nhân viên cần được hỗ trợ.,1,1-7,validation
+máy tính màn hình xanh,Xin kiểm tra và phản hồi.,1,1-7,validation
+máy tính chạy rất chậm,Nhờ hỗ trợ tại phòng kinh doanh.,1,1-8,test
+máy tính chạy rất chậm,Vấn đề phát sinh hôm nay.,1,1-8,test
+máy tính chạy rất chậm,Xin hướng dẫn giúp tôi.,1,1-8,test
+máy tính chạy rất chậm,Cần hỗ trợ trong giờ làm việc.,1,1-8,test
+máy tính chạy rất chậm,Nhờ bộ phận phụ trách kiểm tra.,1,1-8,test
+máy tính chạy rất chậm,Tôi gửi yêu cầu qua hệ thống.,1,1-8,test
+máy tính chạy rất chậm,Mong nhận được hướng dẫn.,1,1-8,test
+máy tính chạy rất chậm,Vui lòng hỗ trợ khi có thể.,1,1-8,test
+máy tính chạy rất chậm,Nhân viên cần được hỗ trợ.,1,1-8,test
+máy tính chạy rất chậm,Xin kiểm tra và phản hồi.,1,1-8,test
+laptop không lên nguồn,Nhờ hỗ trợ tại phòng kinh doanh.,1,1-9,test
+laptop không lên nguồn,Vấn đề phát sinh hôm nay.,1,1-9,test
+laptop không lên nguồn,Xin hướng dẫn giúp tôi.,1,1-9,test
+laptop không lên nguồn,Cần hỗ trợ trong giờ làm việc.,1,1-9,test
+laptop không lên nguồn,Nhờ bộ phận phụ trách kiểm tra.,1,1-9,test
+laptop không lên nguồn,Tôi gửi yêu cầu qua hệ thống.,1,1-9,test
+laptop không lên nguồn,Mong nhận được hướng dẫn.,1,1-9,test
+laptop không lên nguồn,Vui lòng hỗ trợ khi có thể.,1,1-9,test
+laptop không lên nguồn,Nhân viên cần được hỗ trợ.,1,1-9,test
+laptop không lên nguồn,Xin kiểm tra và phản hồi.,1,1-9,test
+máy in kẹt giấy,Nhờ hỗ trợ tại phòng kinh doanh.,2,2-0,train
+máy in kẹt giấy,Vấn đề phát sinh hôm nay.,2,2-0,train
+máy in kẹt giấy,Xin hướng dẫn giúp tôi.,2,2-0,train
+máy in kẹt giấy,Cần hỗ trợ trong giờ làm việc.,2,2-0,train
+máy in kẹt giấy,Nhờ bộ phận phụ trách kiểm tra.,2,2-0,train
+máy in kẹt giấy,Tôi gửi yêu cầu qua hệ thống.,2,2-0,train
+máy in kẹt giấy,Mong nhận được hướng dẫn.,2,2-0,train
+máy in kẹt giấy,Vui lòng hỗ trợ khi có thể.,2,2-0,train
+máy in kẹt giấy,Nhân viên cần được hỗ trợ.,2,2-0,train
+máy in kẹt giấy,Xin kiểm tra và phản hồi.,2,2-0,train
+máy in không ra mực,Nhờ hỗ trợ tại phòng kinh doanh.,2,2-1,train
+máy in không ra mực,Vấn đề phát sinh hôm nay.,2,2-1,train
+máy in không ra mực,Xin hướng dẫn giúp tôi.,2,2-1,train
+máy in không ra mực,Cần hỗ trợ trong giờ làm việc.,2,2-1,train
+máy in không ra mực,Nhờ bộ phận phụ trách kiểm tra.,2,2-1,train
+máy in không ra mực,Tôi gửi yêu cầu qua hệ thống.,2,2-1,train
+máy in không ra mực,Mong nhận được hướng dẫn.,2,2-1,train
+máy in không ra mực,Vui lòng hỗ trợ khi có thể.,2,2-1,train
+máy in không ra mực,Nhân viên cần được hỗ trợ.,2,2-1,train
+máy in không ra mực,Xin kiểm tra và phản hồi.,2,2-1,train
+máy in báo offline,Nhờ hỗ trợ tại phòng kinh doanh.,2,2-2,train
+máy in báo offline,Vấn đề phát sinh hôm nay.,2,2-2,train
+máy in báo offline,Xin hướng dẫn giúp tôi.,2,2-2,train
+máy in báo offline,Cần hỗ trợ trong giờ làm việc.,2,2-2,train
+máy in báo offline,Nhờ bộ phận phụ trách kiểm tra.,2,2-2,train
+máy in báo offline,Tôi gửi yêu cầu qua hệ thống.,2,2-2,train
+máy in báo offline,Mong nhận được hướng dẫn.,2,2-2,train
+máy in báo offline,Vui lòng hỗ trợ khi có thể.,2,2-2,train
+máy in báo offline,Nhân viên cần được hỗ trợ.,2,2-2,train
+máy in báo offline,Xin kiểm tra và phản hồi.,2,2-2,train
+bản in bị sọc,Nhờ hỗ trợ tại phòng kinh doanh.,2,2-3,train
+bản in bị sọc,Vấn đề phát sinh hôm nay.,2,2-3,train
+bản in bị sọc,Xin hướng dẫn giúp tôi.,2,2-3,train
+bản in bị sọc,Cần hỗ trợ trong giờ làm việc.,2,2-3,train
+bản in bị sọc,Nhờ bộ phận phụ trách kiểm tra.,2,2-3,train
+bản in bị sọc,Tôi gửi yêu cầu qua hệ thống.,2,2-3,train
+bản in bị sọc,Mong nhận được hướng dẫn.,2,2-3,train
+bản in bị sọc,Vui lòng hỗ trợ khi có thể.,2,2-3,train
+bản in bị sọc,Nhân viên cần được hỗ trợ.,2,2-3,train
+bản in bị sọc,Xin kiểm tra và phản hồi.,2,2-3,train
+máy in kéo nhiều tờ,Nhờ hỗ trợ tại phòng kinh doanh.,2,2-4,train
+máy in kéo nhiều tờ,Vấn đề phát sinh hôm nay.,2,2-4,train
+máy in kéo nhiều tờ,Xin hướng dẫn giúp tôi.,2,2-4,train
+máy in kéo nhiều tờ,Cần hỗ trợ trong giờ làm việc.,2,2-4,train
+máy in kéo nhiều tờ,Nhờ bộ phận phụ trách kiểm tra.,2,2-4,train
+máy in kéo nhiều tờ,Tôi gửi yêu cầu qua hệ thống.,2,2-4,train
+máy in kéo nhiều tờ,Mong nhận được hướng dẫn.,2,2-4,train
+máy in kéo nhiều tờ,Vui lòng hỗ trợ khi có thể.,2,2-4,train
+máy in kéo nhiều tờ,Nhân viên cần được hỗ trợ.,2,2-4,train
+máy in kéo nhiều tờ,Xin kiểm tra và phản hồi.,2,2-4,train
+máy in không nhận lệnh,Nhờ hỗ trợ tại phòng kinh doanh.,2,2-5,train
+máy in không nhận lệnh,Vấn đề phát sinh hôm nay.,2,2-5,train
+máy in không nhận lệnh,Xin hướng dẫn giúp tôi.,2,2-5,train
+máy in không nhận lệnh,Cần hỗ trợ trong giờ làm việc.,2,2-5,train
+máy in không nhận lệnh,Nhờ bộ phận phụ trách kiểm tra.,2,2-5,train
+máy in không nhận lệnh,Tôi gửi yêu cầu qua hệ thống.,2,2-5,train
+máy in không nhận lệnh,Mong nhận được hướng dẫn.,2,2-5,train
+máy in không nhận lệnh,Vui lòng hỗ trợ khi có thể.,2,2-5,train
+máy in không nhận lệnh,Nhân viên cần được hỗ trợ.,2,2-5,train
+máy in không nhận lệnh,Xin kiểm tra và phản hồi.,2,2-5,train
+máy in báo hết toner,Nhờ hỗ trợ tại phòng kinh doanh.,2,2-6,train
+máy in báo hết toner,Vấn đề phát sinh hôm nay.,2,2-6,train
+máy in báo hết toner,Xin hướng dẫn giúp tôi.,2,2-6,train
+máy in báo hết toner,Cần hỗ trợ trong giờ làm việc.,2,2-6,train
+máy in báo hết toner,Nhờ bộ phận phụ trách kiểm tra.,2,2-6,train
+máy in báo hết toner,Tôi gửi yêu cầu qua hệ thống.,2,2-6,train
+máy in báo hết toner,Mong nhận được hướng dẫn.,2,2-6,train
+máy in báo hết toner,Vui lòng hỗ trợ khi có thể.,2,2-6,train
+máy in báo hết toner,Nhân viên cần được hỗ trợ.,2,2-6,train
+máy in báo hết toner,Xin kiểm tra và phản hồi.,2,2-6,train
+máy in in trắng,Nhờ hỗ trợ tại phòng kinh doanh.,2,2-7,validation
+máy in in trắng,Vấn đề phát sinh hôm nay.,2,2-7,validation
+máy in in trắng,Xin hướng dẫn giúp tôi.,2,2-7,validation
+máy in in trắng,Cần hỗ trợ trong giờ làm việc.,2,2-7,validation
+máy in in trắng,Nhờ bộ phận phụ trách kiểm tra.,2,2-7,validation
+máy in in trắng,Tôi gửi yêu cầu qua hệ thống.,2,2-7,validation
+máy in in trắng,Mong nhận được hướng dẫn.,2,2-7,validation
+máy in in trắng,Vui lòng hỗ trợ khi có thể.,2,2-7,validation
+máy in in trắng,Nhân viên cần được hỗ trợ.,2,2-7,validation
+máy in in trắng,Xin kiểm tra và phản hồi.,2,2-7,validation
+máy in nhòe chữ,Nhờ hỗ trợ tại phòng kinh doanh.,2,2-8,test
+máy in nhòe chữ,Vấn đề phát sinh hôm nay.,2,2-8,test
+máy in nhòe chữ,Xin hướng dẫn giúp tôi.,2,2-8,test
+máy in nhòe chữ,Cần hỗ trợ trong giờ làm việc.,2,2-8,test
+máy in nhòe chữ,Nhờ bộ phận phụ trách kiểm tra.,2,2-8,test
+máy in nhòe chữ,Tôi gửi yêu cầu qua hệ thống.,2,2-8,test
+máy in nhòe chữ,Mong nhận được hướng dẫn.,2,2-8,test
+máy in nhòe chữ,Vui lòng hỗ trợ khi có thể.,2,2-8,test
+máy in nhòe chữ,Nhân viên cần được hỗ trợ.,2,2-8,test
+máy in nhòe chữ,Xin kiểm tra và phản hồi.,2,2-8,test
+máy in không kết nối,Nhờ hỗ trợ tại phòng kinh doanh.,2,2-9,test
+máy in không kết nối,Vấn đề phát sinh hôm nay.,2,2-9,test
+máy in không kết nối,Xin hướng dẫn giúp tôi.,2,2-9,test
+máy in không kết nối,Cần hỗ trợ trong giờ làm việc.,2,2-9,test
+máy in không kết nối,Nhờ bộ phận phụ trách kiểm tra.,2,2-9,test
+máy in không kết nối,Tôi gửi yêu cầu qua hệ thống.,2,2-9,test
+máy in không kết nối,Mong nhận được hướng dẫn.,2,2-9,test
+máy in không kết nối,Vui lòng hỗ trợ khi có thể.,2,2-9,test
+máy in không kết nối,Nhân viên cần được hỗ trợ.,2,2-9,test
+máy in không kết nối,Xin kiểm tra và phản hồi.,2,2-9,test
+cài đặt Excel,Nhờ hỗ trợ tại phòng kinh doanh.,3,3-0,train
+cài đặt Excel,Vấn đề phát sinh hôm nay.,3,3-0,train
+cài đặt Excel,Xin hướng dẫn giúp tôi.,3,3-0,train
+cài đặt Excel,Cần hỗ trợ trong giờ làm việc.,3,3-0,train
+cài đặt Excel,Nhờ bộ phận phụ trách kiểm tra.,3,3-0,train
+cài đặt Excel,Tôi gửi yêu cầu qua hệ thống.,3,3-0,train
+cài đặt Excel,Mong nhận được hướng dẫn.,3,3-0,train
+cài đặt Excel,Vui lòng hỗ trợ khi có thể.,3,3-0,train
+cài đặt Excel,Nhân viên cần được hỗ trợ.,3,3-0,train
+cài đặt Excel,Xin kiểm tra và phản hồi.,3,3-0,train
+cài phần mềm kế toán,Nhờ hỗ trợ tại phòng kinh doanh.,3,3-1,train
+cài phần mềm kế toán,Vấn đề phát sinh hôm nay.,3,3-1,train
+cài phần mềm kế toán,Xin hướng dẫn giúp tôi.,3,3-1,train
+cài phần mềm kế toán,Cần hỗ trợ trong giờ làm việc.,3,3-1,train
+cài phần mềm kế toán,Nhờ bộ phận phụ trách kiểm tra.,3,3-1,train
+cài phần mềm kế toán,Tôi gửi yêu cầu qua hệ thống.,3,3-1,train
+cài phần mềm kế toán,Mong nhận được hướng dẫn.,3,3-1,train
+cài phần mềm kế toán,Vui lòng hỗ trợ khi có thể.,3,3-1,train
+cài phần mềm kế toán,Nhân viên cần được hỗ trợ.,3,3-1,train
+cài phần mềm kế toán,Xin kiểm tra và phản hồi.,3,3-1,train
+cài trình duyệt Chrome,Nhờ hỗ trợ tại phòng kinh doanh.,3,3-2,train
+cài trình duyệt Chrome,Vấn đề phát sinh hôm nay.,3,3-2,train
+cài trình duyệt Chrome,Xin hướng dẫn giúp tôi.,3,3-2,train
+cài trình duyệt Chrome,Cần hỗ trợ trong giờ làm việc.,3,3-2,train
+cài trình duyệt Chrome,Nhờ bộ phận phụ trách kiểm tra.,3,3-2,train
+cài trình duyệt Chrome,Tôi gửi yêu cầu qua hệ thống.,3,3-2,train
+cài trình duyệt Chrome,Mong nhận được hướng dẫn.,3,3-2,train
+cài trình duyệt Chrome,Vui lòng hỗ trợ khi có thể.,3,3-2,train
+cài trình duyệt Chrome,Nhân viên cần được hỗ trợ.,3,3-2,train
+cài trình duyệt Chrome,Xin kiểm tra và phản hồi.,3,3-2,train
+cài ứng dụng họp trực tuyến,Nhờ hỗ trợ tại phòng kinh doanh.,3,3-3,train
+cài ứng dụng họp trực tuyến,Vấn đề phát sinh hôm nay.,3,3-3,train
+cài ứng dụng họp trực tuyến,Xin hướng dẫn giúp tôi.,3,3-3,train
+cài ứng dụng họp trực tuyến,Cần hỗ trợ trong giờ làm việc.,3,3-3,train
+cài ứng dụng họp trực tuyến,Nhờ bộ phận phụ trách kiểm tra.,3,3-3,train
+cài ứng dụng họp trực tuyến,Tôi gửi yêu cầu qua hệ thống.,3,3-3,train
+cài ứng dụng họp trực tuyến,Mong nhận được hướng dẫn.,3,3-3,train
+cài ứng dụng họp trực tuyến,Vui lòng hỗ trợ khi có thể.,3,3-3,train
+cài ứng dụng họp trực tuyến,Nhân viên cần được hỗ trợ.,3,3-3,train
+cài ứng dụng họp trực tuyến,Xin kiểm tra và phản hồi.,3,3-3,train
+cài bộ Office,Nhờ hỗ trợ tại phòng kinh doanh.,3,3-4,train
+cài bộ Office,Vấn đề phát sinh hôm nay.,3,3-4,train
+cài bộ Office,Xin hướng dẫn giúp tôi.,3,3-4,train
+cài bộ Office,Cần hỗ trợ trong giờ làm việc.,3,3-4,train
+cài bộ Office,Nhờ bộ phận phụ trách kiểm tra.,3,3-4,train
+cài bộ Office,Tôi gửi yêu cầu qua hệ thống.,3,3-4,train
+cài bộ Office,Mong nhận được hướng dẫn.,3,3-4,train
+cài bộ Office,Vui lòng hỗ trợ khi có thể.,3,3-4,train
+cài bộ Office,Nhân viên cần được hỗ trợ.,3,3-4,train
+cài bộ Office,Xin kiểm tra và phản hồi.,3,3-4,train
+cài chương trình diệt virus,Nhờ hỗ trợ tại phòng kinh doanh.,3,3-5,train
+cài chương trình diệt virus,Vấn đề phát sinh hôm nay.,3,3-5,train
+cài chương trình diệt virus,Xin hướng dẫn giúp tôi.,3,3-5,train
+cài chương trình diệt virus,Cần hỗ trợ trong giờ làm việc.,3,3-5,train
+cài chương trình diệt virus,Nhờ bộ phận phụ trách kiểm tra.,3,3-5,train
+cài chương trình diệt virus,Tôi gửi yêu cầu qua hệ thống.,3,3-5,train
+cài chương trình diệt virus,Mong nhận được hướng dẫn.,3,3-5,train
+cài chương trình diệt virus,Vui lòng hỗ trợ khi có thể.,3,3-5,train
+cài chương trình diệt virus,Nhân viên cần được hỗ trợ.,3,3-5,train
+cài chương trình diệt virus,Xin kiểm tra và phản hồi.,3,3-5,train
+cài công cụ lập trình,Nhờ hỗ trợ tại phòng kinh doanh.,3,3-6,train
+cài công cụ lập trình,Vấn đề phát sinh hôm nay.,3,3-6,train
+cài công cụ lập trình,Xin hướng dẫn giúp tôi.,3,3-6,train
+cài công cụ lập trình,Cần hỗ trợ trong giờ làm việc.,3,3-6,train
+cài công cụ lập trình,Nhờ bộ phận phụ trách kiểm tra.,3,3-6,train
+cài công cụ lập trình,Tôi gửi yêu cầu qua hệ thống.,3,3-6,train
+cài công cụ lập trình,Mong nhận được hướng dẫn.,3,3-6,train
+cài công cụ lập trình,Vui lòng hỗ trợ khi có thể.,3,3-6,train
+cài công cụ lập trình,Nhân viên cần được hỗ trợ.,3,3-6,train
+cài công cụ lập trình,Xin kiểm tra và phản hồi.,3,3-6,train
+cài đặt ứng dụng quản lý,Nhờ hỗ trợ tại phòng kinh doanh.,3,3-7,validation
+cài đặt ứng dụng quản lý,Vấn đề phát sinh hôm nay.,3,3-7,validation
+cài đặt ứng dụng quản lý,Xin hướng dẫn giúp tôi.,3,3-7,validation
+cài đặt ứng dụng quản lý,Cần hỗ trợ trong giờ làm việc.,3,3-7,validation
+cài đặt ứng dụng quản lý,Nhờ bộ phận phụ trách kiểm tra.,3,3-7,validation
+cài đặt ứng dụng quản lý,Tôi gửi yêu cầu qua hệ thống.,3,3-7,validation
+cài đặt ứng dụng quản lý,Mong nhận được hướng dẫn.,3,3-7,validation
+cài đặt ứng dụng quản lý,Vui lòng hỗ trợ khi có thể.,3,3-7,validation
+cài đặt ứng dụng quản lý,Nhân viên cần được hỗ trợ.,3,3-7,validation
+cài đặt ứng dụng quản lý,Xin kiểm tra và phản hồi.,3,3-7,validation
+cài phần mềm đọc PDF,Nhờ hỗ trợ tại phòng kinh doanh.,3,3-8,test
+cài phần mềm đọc PDF,Vấn đề phát sinh hôm nay.,3,3-8,test
+cài phần mềm đọc PDF,Xin hướng dẫn giúp tôi.,3,3-8,test
+cài phần mềm đọc PDF,Cần hỗ trợ trong giờ làm việc.,3,3-8,test
+cài phần mềm đọc PDF,Nhờ bộ phận phụ trách kiểm tra.,3,3-8,test
+cài phần mềm đọc PDF,Tôi gửi yêu cầu qua hệ thống.,3,3-8,test
+cài phần mềm đọc PDF,Mong nhận được hướng dẫn.,3,3-8,test
+cài phần mềm đọc PDF,Vui lòng hỗ trợ khi có thể.,3,3-8,test
+cài phần mềm đọc PDF,Nhân viên cần được hỗ trợ.,3,3-8,test
+cài phần mềm đọc PDF,Xin kiểm tra và phản hồi.,3,3-8,test
+cài thêm phần mềm thiết kế,Nhờ hỗ trợ tại phòng kinh doanh.,3,3-9,test
+cài thêm phần mềm thiết kế,Vấn đề phát sinh hôm nay.,3,3-9,test
+cài thêm phần mềm thiết kế,Xin hướng dẫn giúp tôi.,3,3-9,test
+cài thêm phần mềm thiết kế,Cần hỗ trợ trong giờ làm việc.,3,3-9,test
+cài thêm phần mềm thiết kế,Nhờ bộ phận phụ trách kiểm tra.,3,3-9,test
+cài thêm phần mềm thiết kế,Tôi gửi yêu cầu qua hệ thống.,3,3-9,test
+cài thêm phần mềm thiết kế,Mong nhận được hướng dẫn.,3,3-9,test
+cài thêm phần mềm thiết kế,Vui lòng hỗ trợ khi có thể.,3,3-9,test
+cài thêm phần mềm thiết kế,Nhân viên cần được hỗ trợ.,3,3-9,test
+cài thêm phần mềm thiết kế,Xin kiểm tra và phản hồi.,3,3-9,test
+phần mềm kế toán bị treo,Nhờ hỗ trợ tại phòng kinh doanh.,4,4-0,train
+phần mềm kế toán bị treo,Vấn đề phát sinh hôm nay.,4,4-0,train
+phần mềm kế toán bị treo,Xin hướng dẫn giúp tôi.,4,4-0,train
+phần mềm kế toán bị treo,Cần hỗ trợ trong giờ làm việc.,4,4-0,train
+phần mềm kế toán bị treo,Nhờ bộ phận phụ trách kiểm tra.,4,4-0,train
+phần mềm kế toán bị treo,Tôi gửi yêu cầu qua hệ thống.,4,4-0,train
+phần mềm kế toán bị treo,Mong nhận được hướng dẫn.,4,4-0,train
+phần mềm kế toán bị treo,Vui lòng hỗ trợ khi có thể.,4,4-0,train
+phần mềm kế toán bị treo,Nhân viên cần được hỗ trợ.,4,4-0,train
+phần mềm kế toán bị treo,Xin kiểm tra và phản hồi.,4,4-0,train
+ứng dụng báo lỗi khi lưu,Nhờ hỗ trợ tại phòng kinh doanh.,4,4-1,train
+ứng dụng báo lỗi khi lưu,Vấn đề phát sinh hôm nay.,4,4-1,train
+ứng dụng báo lỗi khi lưu,Xin hướng dẫn giúp tôi.,4,4-1,train
+ứng dụng báo lỗi khi lưu,Cần hỗ trợ trong giờ làm việc.,4,4-1,train
+ứng dụng báo lỗi khi lưu,Nhờ bộ phận phụ trách kiểm tra.,4,4-1,train
+ứng dụng báo lỗi khi lưu,Tôi gửi yêu cầu qua hệ thống.,4,4-1,train
+ứng dụng báo lỗi khi lưu,Mong nhận được hướng dẫn.,4,4-1,train
+ứng dụng báo lỗi khi lưu,Vui lòng hỗ trợ khi có thể.,4,4-1,train
+ứng dụng báo lỗi khi lưu,Nhân viên cần được hỗ trợ.,4,4-1,train
+ứng dụng báo lỗi khi lưu,Xin kiểm tra và phản hồi.,4,4-1,train
+Excel đóng đột ngột,Nhờ hỗ trợ tại phòng kinh doanh.,4,4-2,train
+Excel đóng đột ngột,Vấn đề phát sinh hôm nay.,4,4-2,train
+Excel đóng đột ngột,Xin hướng dẫn giúp tôi.,4,4-2,train
+Excel đóng đột ngột,Cần hỗ trợ trong giờ làm việc.,4,4-2,train
+Excel đóng đột ngột,Nhờ bộ phận phụ trách kiểm tra.,4,4-2,train
+Excel đóng đột ngột,Tôi gửi yêu cầu qua hệ thống.,4,4-2,train
+Excel đóng đột ngột,Mong nhận được hướng dẫn.,4,4-2,train
+Excel đóng đột ngột,Vui lòng hỗ trợ khi có thể.,4,4-2,train
+Excel đóng đột ngột,Nhân viên cần được hỗ trợ.,4,4-2,train
+Excel đóng đột ngột,Xin kiểm tra và phản hồi.,4,4-2,train
+phần mềm không xuất báo cáo,Nhờ hỗ trợ tại phòng kinh doanh.,4,4-3,train
+phần mềm không xuất báo cáo,Vấn đề phát sinh hôm nay.,4,4-3,train
+phần mềm không xuất báo cáo,Xin hướng dẫn giúp tôi.,4,4-3,train
+phần mềm không xuất báo cáo,Cần hỗ trợ trong giờ làm việc.,4,4-3,train
+phần mềm không xuất báo cáo,Nhờ bộ phận phụ trách kiểm tra.,4,4-3,train
+phần mềm không xuất báo cáo,Tôi gửi yêu cầu qua hệ thống.,4,4-3,train
+phần mềm không xuất báo cáo,Mong nhận được hướng dẫn.,4,4-3,train
+phần mềm không xuất báo cáo,Vui lòng hỗ trợ khi có thể.,4,4-3,train
+phần mềm không xuất báo cáo,Nhân viên cần được hỗ trợ.,4,4-3,train
+phần mềm không xuất báo cáo,Xin kiểm tra và phản hồi.,4,4-3,train
+ứng dụng lỗi cập nhật,Nhờ hỗ trợ tại phòng kinh doanh.,4,4-4,train
+ứng dụng lỗi cập nhật,Vấn đề phát sinh hôm nay.,4,4-4,train
+ứng dụng lỗi cập nhật,Xin hướng dẫn giúp tôi.,4,4-4,train
+ứng dụng lỗi cập nhật,Cần hỗ trợ trong giờ làm việc.,4,4-4,train
+ứng dụng lỗi cập nhật,Nhờ bộ phận phụ trách kiểm tra.,4,4-4,train
+ứng dụng lỗi cập nhật,Tôi gửi yêu cầu qua hệ thống.,4,4-4,train
+ứng dụng lỗi cập nhật,Mong nhận được hướng dẫn.,4,4-4,train
+ứng dụng lỗi cập nhật,Vui lòng hỗ trợ khi có thể.,4,4-4,train
+ứng dụng lỗi cập nhật,Nhân viên cần được hỗ trợ.,4,4-4,train
+ứng dụng lỗi cập nhật,Xin kiểm tra và phản hồi.,4,4-4,train
+chương trình báo exception,Nhờ hỗ trợ tại phòng kinh doanh.,4,4-5,train
+chương trình báo exception,Vấn đề phát sinh hôm nay.,4,4-5,train
+chương trình báo exception,Xin hướng dẫn giúp tôi.,4,4-5,train
+chương trình báo exception,Cần hỗ trợ trong giờ làm việc.,4,4-5,train
+chương trình báo exception,Nhờ bộ phận phụ trách kiểm tra.,4,4-5,train
+chương trình báo exception,Tôi gửi yêu cầu qua hệ thống.,4,4-5,train
+chương trình báo exception,Mong nhận được hướng dẫn.,4,4-5,train
+chương trình báo exception,Vui lòng hỗ trợ khi có thể.,4,4-5,train
+chương trình báo exception,Nhân viên cần được hỗ trợ.,4,4-5,train
+chương trình báo exception,Xin kiểm tra và phản hồi.,4,4-5,train
+phần mềm không mở được,Nhờ hỗ trợ tại phòng kinh doanh.,4,4-6,train
+phần mềm không mở được,Vấn đề phát sinh hôm nay.,4,4-6,train
+phần mềm không mở được,Xin hướng dẫn giúp tôi.,4,4-6,train
+phần mềm không mở được,Cần hỗ trợ trong giờ làm việc.,4,4-6,train
+phần mềm không mở được,Nhờ bộ phận phụ trách kiểm tra.,4,4-6,train
+phần mềm không mở được,Tôi gửi yêu cầu qua hệ thống.,4,4-6,train
+phần mềm không mở được,Mong nhận được hướng dẫn.,4,4-6,train
+phần mềm không mở được,Vui lòng hỗ trợ khi có thể.,4,4-6,train
+phần mềm không mở được,Nhân viên cần được hỗ trợ.,4,4-6,train
+phần mềm không mở được,Xin kiểm tra và phản hồi.,4,4-6,train
+ứng dụng sai dữ liệu hiển thị,Nhờ hỗ trợ tại phòng kinh doanh.,4,4-7,validation
+ứng dụng sai dữ liệu hiển thị,Vấn đề phát sinh hôm nay.,4,4-7,validation
+ứng dụng sai dữ liệu hiển thị,Xin hướng dẫn giúp tôi.,4,4-7,validation
+ứng dụng sai dữ liệu hiển thị,Cần hỗ trợ trong giờ làm việc.,4,4-7,validation
+ứng dụng sai dữ liệu hiển thị,Nhờ bộ phận phụ trách kiểm tra.,4,4-7,validation
+ứng dụng sai dữ liệu hiển thị,Tôi gửi yêu cầu qua hệ thống.,4,4-7,validation
+ứng dụng sai dữ liệu hiển thị,Mong nhận được hướng dẫn.,4,4-7,validation
+ứng dụng sai dữ liệu hiển thị,Vui lòng hỗ trợ khi có thể.,4,4-7,validation
+ứng dụng sai dữ liệu hiển thị,Nhân viên cần được hỗ trợ.,4,4-7,validation
+ứng dụng sai dữ liệu hiển thị,Xin kiểm tra và phản hồi.,4,4-7,validation
+phần mềm bị crash,Nhờ hỗ trợ tại phòng kinh doanh.,4,4-8,test
+phần mềm bị crash,Vấn đề phát sinh hôm nay.,4,4-8,test
+phần mềm bị crash,Xin hướng dẫn giúp tôi.,4,4-8,test
+phần mềm bị crash,Cần hỗ trợ trong giờ làm việc.,4,4-8,test
+phần mềm bị crash,Nhờ bộ phận phụ trách kiểm tra.,4,4-8,test
+phần mềm bị crash,Tôi gửi yêu cầu qua hệ thống.,4,4-8,test
+phần mềm bị crash,Mong nhận được hướng dẫn.,4,4-8,test
+phần mềm bị crash,Vui lòng hỗ trợ khi có thể.,4,4-8,test
+phần mềm bị crash,Nhân viên cần được hỗ trợ.,4,4-8,test
+phần mềm bị crash,Xin kiểm tra và phản hồi.,4,4-8,test
+chương trình lỗi khi thao tác,Nhờ hỗ trợ tại phòng kinh doanh.,4,4-9,test
+chương trình lỗi khi thao tác,Vấn đề phát sinh hôm nay.,4,4-9,test
+chương trình lỗi khi thao tác,Xin hướng dẫn giúp tôi.,4,4-9,test
+chương trình lỗi khi thao tác,Cần hỗ trợ trong giờ làm việc.,4,4-9,test
+chương trình lỗi khi thao tác,Nhờ bộ phận phụ trách kiểm tra.,4,4-9,test
+chương trình lỗi khi thao tác,Tôi gửi yêu cầu qua hệ thống.,4,4-9,test
+chương trình lỗi khi thao tác,Mong nhận được hướng dẫn.,4,4-9,test
+chương trình lỗi khi thao tác,Vui lòng hỗ trợ khi có thể.,4,4-9,test
+chương trình lỗi khi thao tác,Nhân viên cần được hỗ trợ.,4,4-9,test
+chương trình lỗi khi thao tác,Xin kiểm tra và phản hồi.,4,4-9,test
+không kết nối Internet,Nhờ hỗ trợ tại phòng kinh doanh.,5,5-0,train
+không kết nối Internet,Vấn đề phát sinh hôm nay.,5,5-0,train
+không kết nối Internet,Xin hướng dẫn giúp tôi.,5,5-0,train
+không kết nối Internet,Cần hỗ trợ trong giờ làm việc.,5,5-0,train
+không kết nối Internet,Nhờ bộ phận phụ trách kiểm tra.,5,5-0,train
+không kết nối Internet,Tôi gửi yêu cầu qua hệ thống.,5,5-0,train
+không kết nối Internet,Mong nhận được hướng dẫn.,5,5-0,train
+không kết nối Internet,Vui lòng hỗ trợ khi có thể.,5,5-0,train
+không kết nối Internet,Nhân viên cần được hỗ trợ.,5,5-0,train
+không kết nối Internet,Xin kiểm tra và phản hồi.,5,5-0,train
+wifi mất mạng,Nhờ hỗ trợ tại phòng kinh doanh.,5,5-1,train
+wifi mất mạng,Vấn đề phát sinh hôm nay.,5,5-1,train
+wifi mất mạng,Xin hướng dẫn giúp tôi.,5,5-1,train
+wifi mất mạng,Cần hỗ trợ trong giờ làm việc.,5,5-1,train
+wifi mất mạng,Nhờ bộ phận phụ trách kiểm tra.,5,5-1,train
+wifi mất mạng,Tôi gửi yêu cầu qua hệ thống.,5,5-1,train
+wifi mất mạng,Mong nhận được hướng dẫn.,5,5-1,train
+wifi mất mạng,Vui lòng hỗ trợ khi có thể.,5,5-1,train
+wifi mất mạng,Nhân viên cần được hỗ trợ.,5,5-1,train
+wifi mất mạng,Xin kiểm tra và phản hồi.,5,5-1,train
+không truy cập website,Nhờ hỗ trợ tại phòng kinh doanh.,5,5-2,train
+không truy cập website,Vấn đề phát sinh hôm nay.,5,5-2,train
+không truy cập website,Xin hướng dẫn giúp tôi.,5,5-2,train
+không truy cập website,Cần hỗ trợ trong giờ làm việc.,5,5-2,train
+không truy cập website,Nhờ bộ phận phụ trách kiểm tra.,5,5-2,train
+không truy cập website,Tôi gửi yêu cầu qua hệ thống.,5,5-2,train
+không truy cập website,Mong nhận được hướng dẫn.,5,5-2,train
+không truy cập website,Vui lòng hỗ trợ khi có thể.,5,5-2,train
+không truy cập website,Nhân viên cần được hỗ trợ.,5,5-2,train
+không truy cập website,Xin kiểm tra và phản hồi.,5,5-2,train
+mạng LAN mất kết nối,Nhờ hỗ trợ tại phòng kinh doanh.,5,5-3,train
+mạng LAN mất kết nối,Vấn đề phát sinh hôm nay.,5,5-3,train
+mạng LAN mất kết nối,Xin hướng dẫn giúp tôi.,5,5-3,train
+mạng LAN mất kết nối,Cần hỗ trợ trong giờ làm việc.,5,5-3,train
+mạng LAN mất kết nối,Nhờ bộ phận phụ trách kiểm tra.,5,5-3,train
+mạng LAN mất kết nối,Tôi gửi yêu cầu qua hệ thống.,5,5-3,train
+mạng LAN mất kết nối,Mong nhận được hướng dẫn.,5,5-3,train
+mạng LAN mất kết nối,Vui lòng hỗ trợ khi có thể.,5,5-3,train
+mạng LAN mất kết nối,Nhân viên cần được hỗ trợ.,5,5-3,train
+mạng LAN mất kết nối,Xin kiểm tra và phản hồi.,5,5-3,train
+Internet chập chờn,Nhờ hỗ trợ tại phòng kinh doanh.,5,5-4,train
+Internet chập chờn,Vấn đề phát sinh hôm nay.,5,5-4,train
+Internet chập chờn,Xin hướng dẫn giúp tôi.,5,5-4,train
+Internet chập chờn,Cần hỗ trợ trong giờ làm việc.,5,5-4,train
+Internet chập chờn,Nhờ bộ phận phụ trách kiểm tra.,5,5-4,train
+Internet chập chờn,Tôi gửi yêu cầu qua hệ thống.,5,5-4,train
+Internet chập chờn,Mong nhận được hướng dẫn.,5,5-4,train
+Internet chập chờn,Vui lòng hỗ trợ khi có thể.,5,5-4,train
+Internet chập chờn,Nhân viên cần được hỗ trợ.,5,5-4,train
+Internet chập chờn,Xin kiểm tra và phản hồi.,5,5-4,train
+wifi không có Internet,Nhờ hỗ trợ tại phòng kinh doanh.,5,5-5,train
+wifi không có Internet,Vấn đề phát sinh hôm nay.,5,5-5,train
+wifi không có Internet,Xin hướng dẫn giúp tôi.,5,5-5,train
+wifi không có Internet,Cần hỗ trợ trong giờ làm việc.,5,5-5,train
+wifi không có Internet,Nhờ bộ phận phụ trách kiểm tra.,5,5-5,train
+wifi không có Internet,Tôi gửi yêu cầu qua hệ thống.,5,5-5,train
+wifi không có Internet,Mong nhận được hướng dẫn.,5,5-5,train
+wifi không có Internet,Vui lòng hỗ trợ khi có thể.,5,5-5,train
+wifi không có Internet,Nhân viên cần được hỗ trợ.,5,5-5,train
+wifi không có Internet,Xin kiểm tra và phản hồi.,5,5-5,train
+mạng nội bộ không truy cập,Nhờ hỗ trợ tại phòng kinh doanh.,5,5-6,train
+mạng nội bộ không truy cập,Vấn đề phát sinh hôm nay.,5,5-6,train
+mạng nội bộ không truy cập,Xin hướng dẫn giúp tôi.,5,5-6,train
+mạng nội bộ không truy cập,Cần hỗ trợ trong giờ làm việc.,5,5-6,train
+mạng nội bộ không truy cập,Nhờ bộ phận phụ trách kiểm tra.,5,5-6,train
+mạng nội bộ không truy cập,Tôi gửi yêu cầu qua hệ thống.,5,5-6,train
+mạng nội bộ không truy cập,Mong nhận được hướng dẫn.,5,5-6,train
+mạng nội bộ không truy cập,Vui lòng hỗ trợ khi có thể.,5,5-6,train
+mạng nội bộ không truy cập,Nhân viên cần được hỗ trợ.,5,5-6,train
+mạng nội bộ không truy cập,Xin kiểm tra và phản hồi.,5,5-6,train
+kết nối mạng bị ngắt,Nhờ hỗ trợ tại phòng kinh doanh.,5,5-7,validation
+kết nối mạng bị ngắt,Vấn đề phát sinh hôm nay.,5,5-7,validation
+kết nối mạng bị ngắt,Xin hướng dẫn giúp tôi.,5,5-7,validation
+kết nối mạng bị ngắt,Cần hỗ trợ trong giờ làm việc.,5,5-7,validation
+kết nối mạng bị ngắt,Nhờ bộ phận phụ trách kiểm tra.,5,5-7,validation
+kết nối mạng bị ngắt,Tôi gửi yêu cầu qua hệ thống.,5,5-7,validation
+kết nối mạng bị ngắt,Mong nhận được hướng dẫn.,5,5-7,validation
+kết nối mạng bị ngắt,Vui lòng hỗ trợ khi có thể.,5,5-7,validation
+kết nối mạng bị ngắt,Nhân viên cần được hỗ trợ.,5,5-7,validation
+kết nối mạng bị ngắt,Xin kiểm tra và phản hồi.,5,5-7,validation
+không vào được mạng,Nhờ hỗ trợ tại phòng kinh doanh.,5,5-8,test
+không vào được mạng,Vấn đề phát sinh hôm nay.,5,5-8,test
+không vào được mạng,Xin hướng dẫn giúp tôi.,5,5-8,test
+không vào được mạng,Cần hỗ trợ trong giờ làm việc.,5,5-8,test
+không vào được mạng,Nhờ bộ phận phụ trách kiểm tra.,5,5-8,test
+không vào được mạng,Tôi gửi yêu cầu qua hệ thống.,5,5-8,test
+không vào được mạng,Mong nhận được hướng dẫn.,5,5-8,test
+không vào được mạng,Vui lòng hỗ trợ khi có thể.,5,5-8,test
+không vào được mạng,Nhân viên cần được hỗ trợ.,5,5-8,test
+không vào được mạng,Xin kiểm tra và phản hồi.,5,5-8,test
+đường truyền Internet lỗi,Nhờ hỗ trợ tại phòng kinh doanh.,5,5-9,test
+đường truyền Internet lỗi,Vấn đề phát sinh hôm nay.,5,5-9,test
+đường truyền Internet lỗi,Xin hướng dẫn giúp tôi.,5,5-9,test
+đường truyền Internet lỗi,Cần hỗ trợ trong giờ làm việc.,5,5-9,test
+đường truyền Internet lỗi,Nhờ bộ phận phụ trách kiểm tra.,5,5-9,test
+đường truyền Internet lỗi,Tôi gửi yêu cầu qua hệ thống.,5,5-9,test
+đường truyền Internet lỗi,Mong nhận được hướng dẫn.,5,5-9,test
+đường truyền Internet lỗi,Vui lòng hỗ trợ khi có thể.,5,5-9,test
+đường truyền Internet lỗi,Nhân viên cần được hỗ trợ.,5,5-9,test
+đường truyền Internet lỗi,Xin kiểm tra và phản hồi.,5,5-9,test
+cấp tài khoản nhân viên mới,Nhờ hỗ trợ tại phòng kinh doanh.,6,6-0,train
+cấp tài khoản nhân viên mới,Vấn đề phát sinh hôm nay.,6,6-0,train
+cấp tài khoản nhân viên mới,Xin hướng dẫn giúp tôi.,6,6-0,train
+cấp tài khoản nhân viên mới,Cần hỗ trợ trong giờ làm việc.,6,6-0,train
+cấp tài khoản nhân viên mới,Nhờ bộ phận phụ trách kiểm tra.,6,6-0,train
+cấp tài khoản nhân viên mới,Tôi gửi yêu cầu qua hệ thống.,6,6-0,train
+cấp tài khoản nhân viên mới,Mong nhận được hướng dẫn.,6,6-0,train
+cấp tài khoản nhân viên mới,Vui lòng hỗ trợ khi có thể.,6,6-0,train
+cấp tài khoản nhân viên mới,Nhân viên cần được hỗ trợ.,6,6-0,train
+cấp tài khoản nhân viên mới,Xin kiểm tra và phản hồi.,6,6-0,train
+tạo tài khoản email công ty,Nhờ hỗ trợ tại phòng kinh doanh.,6,6-1,train
+tạo tài khoản email công ty,Vấn đề phát sinh hôm nay.,6,6-1,train
+tạo tài khoản email công ty,Xin hướng dẫn giúp tôi.,6,6-1,train
+tạo tài khoản email công ty,Cần hỗ trợ trong giờ làm việc.,6,6-1,train
+tạo tài khoản email công ty,Nhờ bộ phận phụ trách kiểm tra.,6,6-1,train
+tạo tài khoản email công ty,Tôi gửi yêu cầu qua hệ thống.,6,6-1,train
+tạo tài khoản email công ty,Mong nhận được hướng dẫn.,6,6-1,train
+tạo tài khoản email công ty,Vui lòng hỗ trợ khi có thể.,6,6-1,train
+tạo tài khoản email công ty,Nhân viên cần được hỗ trợ.,6,6-1,train
+tạo tài khoản email công ty,Xin kiểm tra và phản hồi.,6,6-1,train
+đăng ký tài khoản nội bộ,Nhờ hỗ trợ tại phòng kinh doanh.,6,6-2,train
+đăng ký tài khoản nội bộ,Vấn đề phát sinh hôm nay.,6,6-2,train
+đăng ký tài khoản nội bộ,Xin hướng dẫn giúp tôi.,6,6-2,train
+đăng ký tài khoản nội bộ,Cần hỗ trợ trong giờ làm việc.,6,6-2,train
+đăng ký tài khoản nội bộ,Nhờ bộ phận phụ trách kiểm tra.,6,6-2,train
+đăng ký tài khoản nội bộ,Tôi gửi yêu cầu qua hệ thống.,6,6-2,train
+đăng ký tài khoản nội bộ,Mong nhận được hướng dẫn.,6,6-2,train
+đăng ký tài khoản nội bộ,Vui lòng hỗ trợ khi có thể.,6,6-2,train
+đăng ký tài khoản nội bộ,Nhân viên cần được hỗ trợ.,6,6-2,train
+đăng ký tài khoản nội bộ,Xin kiểm tra và phản hồi.,6,6-2,train
+cấp user cho nhân sự mới,Nhờ hỗ trợ tại phòng kinh doanh.,6,6-3,train
+cấp user cho nhân sự mới,Vấn đề phát sinh hôm nay.,6,6-3,train
+cấp user cho nhân sự mới,Xin hướng dẫn giúp tôi.,6,6-3,train
+cấp user cho nhân sự mới,Cần hỗ trợ trong giờ làm việc.,6,6-3,train
+cấp user cho nhân sự mới,Nhờ bộ phận phụ trách kiểm tra.,6,6-3,train
+cấp user cho nhân sự mới,Tôi gửi yêu cầu qua hệ thống.,6,6-3,train
+cấp user cho nhân sự mới,Mong nhận được hướng dẫn.,6,6-3,train
+cấp user cho nhân sự mới,Vui lòng hỗ trợ khi có thể.,6,6-3,train
+cấp user cho nhân sự mới,Nhân viên cần được hỗ trợ.,6,6-3,train
+cấp user cho nhân sự mới,Xin kiểm tra và phản hồi.,6,6-3,train
+tạo tài khoản phần mềm,Nhờ hỗ trợ tại phòng kinh doanh.,6,6-4,train
+tạo tài khoản phần mềm,Vấn đề phát sinh hôm nay.,6,6-4,train
+tạo tài khoản phần mềm,Xin hướng dẫn giúp tôi.,6,6-4,train
+tạo tài khoản phần mềm,Cần hỗ trợ trong giờ làm việc.,6,6-4,train
+tạo tài khoản phần mềm,Nhờ bộ phận phụ trách kiểm tra.,6,6-4,train
+tạo tài khoản phần mềm,Tôi gửi yêu cầu qua hệ thống.,6,6-4,train
+tạo tài khoản phần mềm,Mong nhận được hướng dẫn.,6,6-4,train
+tạo tài khoản phần mềm,Vui lòng hỗ trợ khi có thể.,6,6-4,train
+tạo tài khoản phần mềm,Nhân viên cần được hỗ trợ.,6,6-4,train
+tạo tài khoản phần mềm,Xin kiểm tra và phản hồi.,6,6-4,train
+mở tài khoản hệ thống,Nhờ hỗ trợ tại phòng kinh doanh.,6,6-5,train
+mở tài khoản hệ thống,Vấn đề phát sinh hôm nay.,6,6-5,train
+mở tài khoản hệ thống,Xin hướng dẫn giúp tôi.,6,6-5,train
+mở tài khoản hệ thống,Cần hỗ trợ trong giờ làm việc.,6,6-5,train
+mở tài khoản hệ thống,Nhờ bộ phận phụ trách kiểm tra.,6,6-5,train
+mở tài khoản hệ thống,Tôi gửi yêu cầu qua hệ thống.,6,6-5,train
+mở tài khoản hệ thống,Mong nhận được hướng dẫn.,6,6-5,train
+mở tài khoản hệ thống,Vui lòng hỗ trợ khi có thể.,6,6-5,train
+mở tài khoản hệ thống,Nhân viên cần được hỗ trợ.,6,6-5,train
+mở tài khoản hệ thống,Xin kiểm tra và phản hồi.,6,6-5,train
+cấp quyền tài khoản mới,Nhờ hỗ trợ tại phòng kinh doanh.,6,6-6,train
+cấp quyền tài khoản mới,Vấn đề phát sinh hôm nay.,6,6-6,train
+cấp quyền tài khoản mới,Xin hướng dẫn giúp tôi.,6,6-6,train
+cấp quyền tài khoản mới,Cần hỗ trợ trong giờ làm việc.,6,6-6,train
+cấp quyền tài khoản mới,Nhờ bộ phận phụ trách kiểm tra.,6,6-6,train
+cấp quyền tài khoản mới,Tôi gửi yêu cầu qua hệ thống.,6,6-6,train
+cấp quyền tài khoản mới,Mong nhận được hướng dẫn.,6,6-6,train
+cấp quyền tài khoản mới,Vui lòng hỗ trợ khi có thể.,6,6-6,train
+cấp quyền tài khoản mới,Nhân viên cần được hỗ trợ.,6,6-6,train
+cấp quyền tài khoản mới,Xin kiểm tra và phản hồi.,6,6-6,train
+tạo email doanh nghiệp,Nhờ hỗ trợ tại phòng kinh doanh.,6,6-7,validation
+tạo email doanh nghiệp,Vấn đề phát sinh hôm nay.,6,6-7,validation
+tạo email doanh nghiệp,Xin hướng dẫn giúp tôi.,6,6-7,validation
+tạo email doanh nghiệp,Cần hỗ trợ trong giờ làm việc.,6,6-7,validation
+tạo email doanh nghiệp,Nhờ bộ phận phụ trách kiểm tra.,6,6-7,validation
+tạo email doanh nghiệp,Tôi gửi yêu cầu qua hệ thống.,6,6-7,validation
+tạo email doanh nghiệp,Mong nhận được hướng dẫn.,6,6-7,validation
+tạo email doanh nghiệp,Vui lòng hỗ trợ khi có thể.,6,6-7,validation
+tạo email doanh nghiệp,Nhân viên cần được hỗ trợ.,6,6-7,validation
+tạo email doanh nghiệp,Xin kiểm tra và phản hồi.,6,6-7,validation
+khởi tạo tài khoản đăng nhập,Nhờ hỗ trợ tại phòng kinh doanh.,6,6-8,test
+khởi tạo tài khoản đăng nhập,Vấn đề phát sinh hôm nay.,6,6-8,test
+khởi tạo tài khoản đăng nhập,Xin hướng dẫn giúp tôi.,6,6-8,test
+khởi tạo tài khoản đăng nhập,Cần hỗ trợ trong giờ làm việc.,6,6-8,test
+khởi tạo tài khoản đăng nhập,Nhờ bộ phận phụ trách kiểm tra.,6,6-8,test
+khởi tạo tài khoản đăng nhập,Tôi gửi yêu cầu qua hệ thống.,6,6-8,test
+khởi tạo tài khoản đăng nhập,Mong nhận được hướng dẫn.,6,6-8,test
+khởi tạo tài khoản đăng nhập,Vui lòng hỗ trợ khi có thể.,6,6-8,test
+khởi tạo tài khoản đăng nhập,Nhân viên cần được hỗ trợ.,6,6-8,test
+khởi tạo tài khoản đăng nhập,Xin kiểm tra và phản hồi.,6,6-8,test
+đề nghị cấp mới user,Nhờ hỗ trợ tại phòng kinh doanh.,6,6-9,test
+đề nghị cấp mới user,Vấn đề phát sinh hôm nay.,6,6-9,test
+đề nghị cấp mới user,Xin hướng dẫn giúp tôi.,6,6-9,test
+đề nghị cấp mới user,Cần hỗ trợ trong giờ làm việc.,6,6-9,test
+đề nghị cấp mới user,Nhờ bộ phận phụ trách kiểm tra.,6,6-9,test
+đề nghị cấp mới user,Tôi gửi yêu cầu qua hệ thống.,6,6-9,test
+đề nghị cấp mới user,Mong nhận được hướng dẫn.,6,6-9,test
+đề nghị cấp mới user,Vui lòng hỗ trợ khi có thể.,6,6-9,test
+đề nghị cấp mới user,Nhân viên cần được hỗ trợ.,6,6-9,test
+đề nghị cấp mới user,Xin kiểm tra và phản hồi.,6,6-9,test
+quên mật khẩu,Nhờ hỗ trợ tại phòng kinh doanh.,7,7-0,train
+quên mật khẩu,Vấn đề phát sinh hôm nay.,7,7-0,train
+quên mật khẩu,Xin hướng dẫn giúp tôi.,7,7-0,train
+quên mật khẩu,Cần hỗ trợ trong giờ làm việc.,7,7-0,train
+quên mật khẩu,Nhờ bộ phận phụ trách kiểm tra.,7,7-0,train
+quên mật khẩu,Tôi gửi yêu cầu qua hệ thống.,7,7-0,train
+quên mật khẩu,Mong nhận được hướng dẫn.,7,7-0,train
+quên mật khẩu,Vui lòng hỗ trợ khi có thể.,7,7-0,train
+quên mật khẩu,Nhân viên cần được hỗ trợ.,7,7-0,train
+quên mật khẩu,Xin kiểm tra và phản hồi.,7,7-0,train
+đặt lại password,Nhờ hỗ trợ tại phòng kinh doanh.,7,7-1,train
+đặt lại password,Vấn đề phát sinh hôm nay.,7,7-1,train
+đặt lại password,Xin hướng dẫn giúp tôi.,7,7-1,train
+đặt lại password,Cần hỗ trợ trong giờ làm việc.,7,7-1,train
+đặt lại password,Nhờ bộ phận phụ trách kiểm tra.,7,7-1,train
+đặt lại password,Tôi gửi yêu cầu qua hệ thống.,7,7-1,train
+đặt lại password,Mong nhận được hướng dẫn.,7,7-1,train
+đặt lại password,Vui lòng hỗ trợ khi có thể.,7,7-1,train
+đặt lại password,Nhân viên cần được hỗ trợ.,7,7-1,train
+đặt lại password,Xin kiểm tra và phản hồi.,7,7-1,train
+không nhớ mật khẩu đăng nhập,Nhờ hỗ trợ tại phòng kinh doanh.,7,7-2,train
+không nhớ mật khẩu đăng nhập,Vấn đề phát sinh hôm nay.,7,7-2,train
+không nhớ mật khẩu đăng nhập,Xin hướng dẫn giúp tôi.,7,7-2,train
+không nhớ mật khẩu đăng nhập,Cần hỗ trợ trong giờ làm việc.,7,7-2,train
+không nhớ mật khẩu đăng nhập,Nhờ bộ phận phụ trách kiểm tra.,7,7-2,train
+không nhớ mật khẩu đăng nhập,Tôi gửi yêu cầu qua hệ thống.,7,7-2,train
+không nhớ mật khẩu đăng nhập,Mong nhận được hướng dẫn.,7,7-2,train
+không nhớ mật khẩu đăng nhập,Vui lòng hỗ trợ khi có thể.,7,7-2,train
+không nhớ mật khẩu đăng nhập,Nhân viên cần được hỗ trợ.,7,7-2,train
+không nhớ mật khẩu đăng nhập,Xin kiểm tra và phản hồi.,7,7-2,train
+reset mật khẩu email,Nhờ hỗ trợ tại phòng kinh doanh.,7,7-3,train
+reset mật khẩu email,Vấn đề phát sinh hôm nay.,7,7-3,train
+reset mật khẩu email,Xin hướng dẫn giúp tôi.,7,7-3,train
+reset mật khẩu email,Cần hỗ trợ trong giờ làm việc.,7,7-3,train
+reset mật khẩu email,Nhờ bộ phận phụ trách kiểm tra.,7,7-3,train
+reset mật khẩu email,Tôi gửi yêu cầu qua hệ thống.,7,7-3,train
+reset mật khẩu email,Mong nhận được hướng dẫn.,7,7-3,train
+reset mật khẩu email,Vui lòng hỗ trợ khi có thể.,7,7-3,train
+reset mật khẩu email,Nhân viên cần được hỗ trợ.,7,7-3,train
+reset mật khẩu email,Xin kiểm tra và phản hồi.,7,7-3,train
+khôi phục mật khẩu,Nhờ hỗ trợ tại phòng kinh doanh.,7,7-4,train
+khôi phục mật khẩu,Vấn đề phát sinh hôm nay.,7,7-4,train
+khôi phục mật khẩu,Xin hướng dẫn giúp tôi.,7,7-4,train
+khôi phục mật khẩu,Cần hỗ trợ trong giờ làm việc.,7,7-4,train
+khôi phục mật khẩu,Nhờ bộ phận phụ trách kiểm tra.,7,7-4,train
+khôi phục mật khẩu,Tôi gửi yêu cầu qua hệ thống.,7,7-4,train
+khôi phục mật khẩu,Mong nhận được hướng dẫn.,7,7-4,train
+khôi phục mật khẩu,Vui lòng hỗ trợ khi có thể.,7,7-4,train
+khôi phục mật khẩu,Nhân viên cần được hỗ trợ.,7,7-4,train
+khôi phục mật khẩu,Xin kiểm tra và phản hồi.,7,7-4,train
+mật khẩu hết hạn,Nhờ hỗ trợ tại phòng kinh doanh.,7,7-5,train
+mật khẩu hết hạn,Vấn đề phát sinh hôm nay.,7,7-5,train
+mật khẩu hết hạn,Xin hướng dẫn giúp tôi.,7,7-5,train
+mật khẩu hết hạn,Cần hỗ trợ trong giờ làm việc.,7,7-5,train
+mật khẩu hết hạn,Nhờ bộ phận phụ trách kiểm tra.,7,7-5,train
+mật khẩu hết hạn,Tôi gửi yêu cầu qua hệ thống.,7,7-5,train
+mật khẩu hết hạn,Mong nhận được hướng dẫn.,7,7-5,train
+mật khẩu hết hạn,Vui lòng hỗ trợ khi có thể.,7,7-5,train
+mật khẩu hết hạn,Nhân viên cần được hỗ trợ.,7,7-5,train
+mật khẩu hết hạn,Xin kiểm tra và phản hồi.,7,7-5,train
+yêu cầu đổi mật khẩu đã quên,Nhờ hỗ trợ tại phòng kinh doanh.,7,7-6,train
+yêu cầu đổi mật khẩu đã quên,Vấn đề phát sinh hôm nay.,7,7-6,train
+yêu cầu đổi mật khẩu đã quên,Xin hướng dẫn giúp tôi.,7,7-6,train
+yêu cầu đổi mật khẩu đã quên,Cần hỗ trợ trong giờ làm việc.,7,7-6,train
+yêu cầu đổi mật khẩu đã quên,Nhờ bộ phận phụ trách kiểm tra.,7,7-6,train
+yêu cầu đổi mật khẩu đã quên,Tôi gửi yêu cầu qua hệ thống.,7,7-6,train
+yêu cầu đổi mật khẩu đã quên,Mong nhận được hướng dẫn.,7,7-6,train
+yêu cầu đổi mật khẩu đã quên,Vui lòng hỗ trợ khi có thể.,7,7-6,train
+yêu cầu đổi mật khẩu đã quên,Nhân viên cần được hỗ trợ.,7,7-6,train
+yêu cầu đổi mật khẩu đã quên,Xin kiểm tra và phản hồi.,7,7-6,train
+không nhớ password,Nhờ hỗ trợ tại phòng kinh doanh.,7,7-7,validation
+không nhớ password,Vấn đề phát sinh hôm nay.,7,7-7,validation
+không nhớ password,Xin hướng dẫn giúp tôi.,7,7-7,validation
+không nhớ password,Cần hỗ trợ trong giờ làm việc.,7,7-7,validation
+không nhớ password,Nhờ bộ phận phụ trách kiểm tra.,7,7-7,validation
+không nhớ password,Tôi gửi yêu cầu qua hệ thống.,7,7-7,validation
+không nhớ password,Mong nhận được hướng dẫn.,7,7-7,validation
+không nhớ password,Vui lòng hỗ trợ khi có thể.,7,7-7,validation
+không nhớ password,Nhân viên cần được hỗ trợ.,7,7-7,validation
+không nhớ password,Xin kiểm tra và phản hồi.,7,7-7,validation
+xin cấp lại mật khẩu,Nhờ hỗ trợ tại phòng kinh doanh.,7,7-8,test
+xin cấp lại mật khẩu,Vấn đề phát sinh hôm nay.,7,7-8,test
+xin cấp lại mật khẩu,Xin hướng dẫn giúp tôi.,7,7-8,test
+xin cấp lại mật khẩu,Cần hỗ trợ trong giờ làm việc.,7,7-8,test
+xin cấp lại mật khẩu,Nhờ bộ phận phụ trách kiểm tra.,7,7-8,test
+xin cấp lại mật khẩu,Tôi gửi yêu cầu qua hệ thống.,7,7-8,test
+xin cấp lại mật khẩu,Mong nhận được hướng dẫn.,7,7-8,test
+xin cấp lại mật khẩu,Vui lòng hỗ trợ khi có thể.,7,7-8,test
+xin cấp lại mật khẩu,Nhân viên cần được hỗ trợ.,7,7-8,test
+xin cấp lại mật khẩu,Xin kiểm tra và phản hồi.,7,7-8,test
+reset password tài khoản,Nhờ hỗ trợ tại phòng kinh doanh.,7,7-9,test
+reset password tài khoản,Vấn đề phát sinh hôm nay.,7,7-9,test
+reset password tài khoản,Xin hướng dẫn giúp tôi.,7,7-9,test
+reset password tài khoản,Cần hỗ trợ trong giờ làm việc.,7,7-9,test
+reset password tài khoản,Nhờ bộ phận phụ trách kiểm tra.,7,7-9,test
+reset password tài khoản,Tôi gửi yêu cầu qua hệ thống.,7,7-9,test
+reset password tài khoản,Mong nhận được hướng dẫn.,7,7-9,test
+reset password tài khoản,Vui lòng hỗ trợ khi có thể.,7,7-9,test
+reset password tài khoản,Nhân viên cần được hỗ trợ.,7,7-9,test
+reset password tài khoản,Xin kiểm tra và phản hồi.,7,7-9,test
+bảng lương sai số ngày công,Nhờ hỗ trợ tại phòng kinh doanh.,8,8-0,train
+bảng lương sai số ngày công,Vấn đề phát sinh hôm nay.,8,8-0,train
+bảng lương sai số ngày công,Xin hướng dẫn giúp tôi.,8,8-0,train
+bảng lương sai số ngày công,Cần hỗ trợ trong giờ làm việc.,8,8-0,train
+bảng lương sai số ngày công,Nhờ bộ phận phụ trách kiểm tra.,8,8-0,train
+bảng lương sai số ngày công,Tôi gửi yêu cầu qua hệ thống.,8,8-0,train
+bảng lương sai số ngày công,Mong nhận được hướng dẫn.,8,8-0,train
+bảng lương sai số ngày công,Vui lòng hỗ trợ khi có thể.,8,8-0,train
+bảng lương sai số ngày công,Nhân viên cần được hỗ trợ.,8,8-0,train
+bảng lương sai số ngày công,Xin kiểm tra và phản hồi.,8,8-0,train
+lương tháng này thiếu,Nhờ hỗ trợ tại phòng kinh doanh.,8,8-1,train
+lương tháng này thiếu,Vấn đề phát sinh hôm nay.,8,8-1,train
+lương tháng này thiếu,Xin hướng dẫn giúp tôi.,8,8-1,train
+lương tháng này thiếu,Cần hỗ trợ trong giờ làm việc.,8,8-1,train
+lương tháng này thiếu,Nhờ bộ phận phụ trách kiểm tra.,8,8-1,train
+lương tháng này thiếu,Tôi gửi yêu cầu qua hệ thống.,8,8-1,train
+lương tháng này thiếu,Mong nhận được hướng dẫn.,8,8-1,train
+lương tháng này thiếu,Vui lòng hỗ trợ khi có thể.,8,8-1,train
+lương tháng này thiếu,Nhân viên cần được hỗ trợ.,8,8-1,train
+lương tháng này thiếu,Xin kiểm tra và phản hồi.,8,8-1,train
+hỏi khoản phụ cấp lương,Nhờ hỗ trợ tại phòng kinh doanh.,8,8-2,train
+hỏi khoản phụ cấp lương,Vấn đề phát sinh hôm nay.,8,8-2,train
+hỏi khoản phụ cấp lương,Xin hướng dẫn giúp tôi.,8,8-2,train
+hỏi khoản phụ cấp lương,Cần hỗ trợ trong giờ làm việc.,8,8-2,train
+hỏi khoản phụ cấp lương,Nhờ bộ phận phụ trách kiểm tra.,8,8-2,train
+hỏi khoản phụ cấp lương,Tôi gửi yêu cầu qua hệ thống.,8,8-2,train
+hỏi khoản phụ cấp lương,Mong nhận được hướng dẫn.,8,8-2,train
+hỏi khoản phụ cấp lương,Vui lòng hỗ trợ khi có thể.,8,8-2,train
+hỏi khoản phụ cấp lương,Nhân viên cần được hỗ trợ.,8,8-2,train
+hỏi khoản phụ cấp lương,Xin kiểm tra và phản hồi.,8,8-2,train
+không nhận phiếu lương,Nhờ hỗ trợ tại phòng kinh doanh.,8,8-3,train
+không nhận phiếu lương,Vấn đề phát sinh hôm nay.,8,8-3,train
+không nhận phiếu lương,Xin hướng dẫn giúp tôi.,8,8-3,train
+không nhận phiếu lương,Cần hỗ trợ trong giờ làm việc.,8,8-3,train
+không nhận phiếu lương,Nhờ bộ phận phụ trách kiểm tra.,8,8-3,train
+không nhận phiếu lương,Tôi gửi yêu cầu qua hệ thống.,8,8-3,train
+không nhận phiếu lương,Mong nhận được hướng dẫn.,8,8-3,train
+không nhận phiếu lương,Vui lòng hỗ trợ khi có thể.,8,8-3,train
+không nhận phiếu lương,Nhân viên cần được hỗ trợ.,8,8-3,train
+không nhận phiếu lương,Xin kiểm tra và phản hồi.,8,8-3,train
+lương làm thêm chưa tính,Nhờ hỗ trợ tại phòng kinh doanh.,8,8-4,train
+lương làm thêm chưa tính,Vấn đề phát sinh hôm nay.,8,8-4,train
+lương làm thêm chưa tính,Xin hướng dẫn giúp tôi.,8,8-4,train
+lương làm thêm chưa tính,Cần hỗ trợ trong giờ làm việc.,8,8-4,train
+lương làm thêm chưa tính,Nhờ bộ phận phụ trách kiểm tra.,8,8-4,train
+lương làm thêm chưa tính,Tôi gửi yêu cầu qua hệ thống.,8,8-4,train
+lương làm thêm chưa tính,Mong nhận được hướng dẫn.,8,8-4,train
+lương làm thêm chưa tính,Vui lòng hỗ trợ khi có thể.,8,8-4,train
+lương làm thêm chưa tính,Nhân viên cần được hỗ trợ.,8,8-4,train
+lương làm thêm chưa tính,Xin kiểm tra và phản hồi.,8,8-4,train
+hỏi khấu trừ lương,Nhờ hỗ trợ tại phòng kinh doanh.,8,8-5,train
+hỏi khấu trừ lương,Vấn đề phát sinh hôm nay.,8,8-5,train
+hỏi khấu trừ lương,Xin hướng dẫn giúp tôi.,8,8-5,train
+hỏi khấu trừ lương,Cần hỗ trợ trong giờ làm việc.,8,8-5,train
+hỏi khấu trừ lương,Nhờ bộ phận phụ trách kiểm tra.,8,8-5,train
+hỏi khấu trừ lương,Tôi gửi yêu cầu qua hệ thống.,8,8-5,train
+hỏi khấu trừ lương,Mong nhận được hướng dẫn.,8,8-5,train
+hỏi khấu trừ lương,Vui lòng hỗ trợ khi có thể.,8,8-5,train
+hỏi khấu trừ lương,Nhân viên cần được hỗ trợ.,8,8-5,train
+hỏi khấu trừ lương,Xin kiểm tra và phản hồi.,8,8-5,train
+sai mức lương thực nhận,Nhờ hỗ trợ tại phòng kinh doanh.,8,8-6,train
+sai mức lương thực nhận,Vấn đề phát sinh hôm nay.,8,8-6,train
+sai mức lương thực nhận,Xin hướng dẫn giúp tôi.,8,8-6,train
+sai mức lương thực nhận,Cần hỗ trợ trong giờ làm việc.,8,8-6,train
+sai mức lương thực nhận,Nhờ bộ phận phụ trách kiểm tra.,8,8-6,train
+sai mức lương thực nhận,Tôi gửi yêu cầu qua hệ thống.,8,8-6,train
+sai mức lương thực nhận,Mong nhận được hướng dẫn.,8,8-6,train
+sai mức lương thực nhận,Vui lòng hỗ trợ khi có thể.,8,8-6,train
+sai mức lương thực nhận,Nhân viên cần được hỗ trợ.,8,8-6,train
+sai mức lương thực nhận,Xin kiểm tra và phản hồi.,8,8-6,train
+thắc mắc tiền lương,Nhờ hỗ trợ tại phòng kinh doanh.,8,8-7,validation
+thắc mắc tiền lương,Vấn đề phát sinh hôm nay.,8,8-7,validation
+thắc mắc tiền lương,Xin hướng dẫn giúp tôi.,8,8-7,validation
+thắc mắc tiền lương,Cần hỗ trợ trong giờ làm việc.,8,8-7,validation
+thắc mắc tiền lương,Nhờ bộ phận phụ trách kiểm tra.,8,8-7,validation
+thắc mắc tiền lương,Tôi gửi yêu cầu qua hệ thống.,8,8-7,validation
+thắc mắc tiền lương,Mong nhận được hướng dẫn.,8,8-7,validation
+thắc mắc tiền lương,Vui lòng hỗ trợ khi có thể.,8,8-7,validation
+thắc mắc tiền lương,Nhân viên cần được hỗ trợ.,8,8-7,validation
+thắc mắc tiền lương,Xin kiểm tra và phản hồi.,8,8-7,validation
+kiểm tra bảng lương,Nhờ hỗ trợ tại phòng kinh doanh.,8,8-8,test
+kiểm tra bảng lương,Vấn đề phát sinh hôm nay.,8,8-8,test
+kiểm tra bảng lương,Xin hướng dẫn giúp tôi.,8,8-8,test
+kiểm tra bảng lương,Cần hỗ trợ trong giờ làm việc.,8,8-8,test
+kiểm tra bảng lương,Nhờ bộ phận phụ trách kiểm tra.,8,8-8,test
+kiểm tra bảng lương,Tôi gửi yêu cầu qua hệ thống.,8,8-8,test
+kiểm tra bảng lương,Mong nhận được hướng dẫn.,8,8-8,test
+kiểm tra bảng lương,Vui lòng hỗ trợ khi có thể.,8,8-8,test
+kiểm tra bảng lương,Nhân viên cần được hỗ trợ.,8,8-8,test
+kiểm tra bảng lương,Xin kiểm tra và phản hồi.,8,8-8,test
+lương chuyển khoản không đúng,Nhờ hỗ trợ tại phòng kinh doanh.,8,8-9,test
+lương chuyển khoản không đúng,Vấn đề phát sinh hôm nay.,8,8-9,test
+lương chuyển khoản không đúng,Xin hướng dẫn giúp tôi.,8,8-9,test
+lương chuyển khoản không đúng,Cần hỗ trợ trong giờ làm việc.,8,8-9,test
+lương chuyển khoản không đúng,Nhờ bộ phận phụ trách kiểm tra.,8,8-9,test
+lương chuyển khoản không đúng,Tôi gửi yêu cầu qua hệ thống.,8,8-9,test
+lương chuyển khoản không đúng,Mong nhận được hướng dẫn.,8,8-9,test
+lương chuyển khoản không đúng,Vui lòng hỗ trợ khi có thể.,8,8-9,test
+lương chuyển khoản không đúng,Nhân viên cần được hỗ trợ.,8,8-9,test
+lương chuyển khoản không đúng,Xin kiểm tra và phản hồi.,8,8-9,test
+tra cứu bảo hiểm xã hội,Nhờ hỗ trợ tại phòng kinh doanh.,9,9-0,train
+tra cứu bảo hiểm xã hội,Vấn đề phát sinh hôm nay.,9,9-0,train
+tra cứu bảo hiểm xã hội,Xin hướng dẫn giúp tôi.,9,9-0,train
+tra cứu bảo hiểm xã hội,Cần hỗ trợ trong giờ làm việc.,9,9-0,train
+tra cứu bảo hiểm xã hội,Nhờ bộ phận phụ trách kiểm tra.,9,9-0,train
+tra cứu bảo hiểm xã hội,Tôi gửi yêu cầu qua hệ thống.,9,9-0,train
+tra cứu bảo hiểm xã hội,Mong nhận được hướng dẫn.,9,9-0,train
+tra cứu bảo hiểm xã hội,Vui lòng hỗ trợ khi có thể.,9,9-0,train
+tra cứu bảo hiểm xã hội,Nhân viên cần được hỗ trợ.,9,9-0,train
+tra cứu bảo hiểm xã hội,Xin kiểm tra và phản hồi.,9,9-0,train
+kiểm tra mã BHXH,Nhờ hỗ trợ tại phòng kinh doanh.,9,9-1,train
+kiểm tra mã BHXH,Vấn đề phát sinh hôm nay.,9,9-1,train
+kiểm tra mã BHXH,Xin hướng dẫn giúp tôi.,9,9-1,train
+kiểm tra mã BHXH,Cần hỗ trợ trong giờ làm việc.,9,9-1,train
+kiểm tra mã BHXH,Nhờ bộ phận phụ trách kiểm tra.,9,9-1,train
+kiểm tra mã BHXH,Tôi gửi yêu cầu qua hệ thống.,9,9-1,train
+kiểm tra mã BHXH,Mong nhận được hướng dẫn.,9,9-1,train
+kiểm tra mã BHXH,Vui lòng hỗ trợ khi có thể.,9,9-1,train
+kiểm tra mã BHXH,Nhân viên cần được hỗ trợ.,9,9-1,train
+kiểm tra mã BHXH,Xin kiểm tra và phản hồi.,9,9-1,train
+hỏi thời gian đóng bảo hiểm,Nhờ hỗ trợ tại phòng kinh doanh.,9,9-2,train
+hỏi thời gian đóng bảo hiểm,Vấn đề phát sinh hôm nay.,9,9-2,train
+hỏi thời gian đóng bảo hiểm,Xin hướng dẫn giúp tôi.,9,9-2,train
+hỏi thời gian đóng bảo hiểm,Cần hỗ trợ trong giờ làm việc.,9,9-2,train
+hỏi thời gian đóng bảo hiểm,Nhờ bộ phận phụ trách kiểm tra.,9,9-2,train
+hỏi thời gian đóng bảo hiểm,Tôi gửi yêu cầu qua hệ thống.,9,9-2,train
+hỏi thời gian đóng bảo hiểm,Mong nhận được hướng dẫn.,9,9-2,train
+hỏi thời gian đóng bảo hiểm,Vui lòng hỗ trợ khi có thể.,9,9-2,train
+hỏi thời gian đóng bảo hiểm,Nhân viên cần được hỗ trợ.,9,9-2,train
+hỏi thời gian đóng bảo hiểm,Xin kiểm tra và phản hồi.,9,9-2,train
+thẻ bảo hiểm y tế,Nhờ hỗ trợ tại phòng kinh doanh.,9,9-3,train
+thẻ bảo hiểm y tế,Vấn đề phát sinh hôm nay.,9,9-3,train
+thẻ bảo hiểm y tế,Xin hướng dẫn giúp tôi.,9,9-3,train
+thẻ bảo hiểm y tế,Cần hỗ trợ trong giờ làm việc.,9,9-3,train
+thẻ bảo hiểm y tế,Nhờ bộ phận phụ trách kiểm tra.,9,9-3,train
+thẻ bảo hiểm y tế,Tôi gửi yêu cầu qua hệ thống.,9,9-3,train
+thẻ bảo hiểm y tế,Mong nhận được hướng dẫn.,9,9-3,train
+thẻ bảo hiểm y tế,Vui lòng hỗ trợ khi có thể.,9,9-3,train
+thẻ bảo hiểm y tế,Nhân viên cần được hỗ trợ.,9,9-3,train
+thẻ bảo hiểm y tế,Xin kiểm tra và phản hồi.,9,9-3,train
+bảo hiểm thất nghiệp,Nhờ hỗ trợ tại phòng kinh doanh.,9,9-4,train
+bảo hiểm thất nghiệp,Vấn đề phát sinh hôm nay.,9,9-4,train
+bảo hiểm thất nghiệp,Xin hướng dẫn giúp tôi.,9,9-4,train
+bảo hiểm thất nghiệp,Cần hỗ trợ trong giờ làm việc.,9,9-4,train
+bảo hiểm thất nghiệp,Nhờ bộ phận phụ trách kiểm tra.,9,9-4,train
+bảo hiểm thất nghiệp,Tôi gửi yêu cầu qua hệ thống.,9,9-4,train
+bảo hiểm thất nghiệp,Mong nhận được hướng dẫn.,9,9-4,train
+bảo hiểm thất nghiệp,Vui lòng hỗ trợ khi có thể.,9,9-4,train
+bảo hiểm thất nghiệp,Nhân viên cần được hỗ trợ.,9,9-4,train
+bảo hiểm thất nghiệp,Xin kiểm tra và phản hồi.,9,9-4,train
+kiểm tra mức đóng BHYT,Nhờ hỗ trợ tại phòng kinh doanh.,9,9-5,train
+kiểm tra mức đóng BHYT,Vấn đề phát sinh hôm nay.,9,9-5,train
+kiểm tra mức đóng BHYT,Xin hướng dẫn giúp tôi.,9,9-5,train
+kiểm tra mức đóng BHYT,Cần hỗ trợ trong giờ làm việc.,9,9-5,train
+kiểm tra mức đóng BHYT,Nhờ bộ phận phụ trách kiểm tra.,9,9-5,train
+kiểm tra mức đóng BHYT,Tôi gửi yêu cầu qua hệ thống.,9,9-5,train
+kiểm tra mức đóng BHYT,Mong nhận được hướng dẫn.,9,9-5,train
+kiểm tra mức đóng BHYT,Vui lòng hỗ trợ khi có thể.,9,9-5,train
+kiểm tra mức đóng BHYT,Nhân viên cần được hỗ trợ.,9,9-5,train
+kiểm tra mức đóng BHYT,Xin kiểm tra và phản hồi.,9,9-5,train
+hỏi quyền lợi bảo hiểm,Nhờ hỗ trợ tại phòng kinh doanh.,9,9-6,train
+hỏi quyền lợi bảo hiểm,Vấn đề phát sinh hôm nay.,9,9-6,train
+hỏi quyền lợi bảo hiểm,Xin hướng dẫn giúp tôi.,9,9-6,train
+hỏi quyền lợi bảo hiểm,Cần hỗ trợ trong giờ làm việc.,9,9-6,train
+hỏi quyền lợi bảo hiểm,Nhờ bộ phận phụ trách kiểm tra.,9,9-6,train
+hỏi quyền lợi bảo hiểm,Tôi gửi yêu cầu qua hệ thống.,9,9-6,train
+hỏi quyền lợi bảo hiểm,Mong nhận được hướng dẫn.,9,9-6,train
+hỏi quyền lợi bảo hiểm,Vui lòng hỗ trợ khi có thể.,9,9-6,train
+hỏi quyền lợi bảo hiểm,Nhân viên cần được hỗ trợ.,9,9-6,train
+hỏi quyền lợi bảo hiểm,Xin kiểm tra và phản hồi.,9,9-6,train
+tra cứu sổ BHXH,Nhờ hỗ trợ tại phòng kinh doanh.,9,9-7,validation
+tra cứu sổ BHXH,Vấn đề phát sinh hôm nay.,9,9-7,validation
+tra cứu sổ BHXH,Xin hướng dẫn giúp tôi.,9,9-7,validation
+tra cứu sổ BHXH,Cần hỗ trợ trong giờ làm việc.,9,9-7,validation
+tra cứu sổ BHXH,Nhờ bộ phận phụ trách kiểm tra.,9,9-7,validation
+tra cứu sổ BHXH,Tôi gửi yêu cầu qua hệ thống.,9,9-7,validation
+tra cứu sổ BHXH,Mong nhận được hướng dẫn.,9,9-7,validation
+tra cứu sổ BHXH,Vui lòng hỗ trợ khi có thể.,9,9-7,validation
+tra cứu sổ BHXH,Nhân viên cần được hỗ trợ.,9,9-7,validation
+tra cứu sổ BHXH,Xin kiểm tra và phản hồi.,9,9-7,validation
+thông tin tham gia bảo hiểm,Nhờ hỗ trợ tại phòng kinh doanh.,9,9-8,test
+thông tin tham gia bảo hiểm,Vấn đề phát sinh hôm nay.,9,9-8,test
+thông tin tham gia bảo hiểm,Xin hướng dẫn giúp tôi.,9,9-8,test
+thông tin tham gia bảo hiểm,Cần hỗ trợ trong giờ làm việc.,9,9-8,test
+thông tin tham gia bảo hiểm,Nhờ bộ phận phụ trách kiểm tra.,9,9-8,test
+thông tin tham gia bảo hiểm,Tôi gửi yêu cầu qua hệ thống.,9,9-8,test
+thông tin tham gia bảo hiểm,Mong nhận được hướng dẫn.,9,9-8,test
+thông tin tham gia bảo hiểm,Vui lòng hỗ trợ khi có thể.,9,9-8,test
+thông tin tham gia bảo hiểm,Nhân viên cần được hỗ trợ.,9,9-8,test
+thông tin tham gia bảo hiểm,Xin kiểm tra và phản hồi.,9,9-8,test
+kiểm tra quá trình đóng BHXH,Nhờ hỗ trợ tại phòng kinh doanh.,9,9-9,test
+kiểm tra quá trình đóng BHXH,Vấn đề phát sinh hôm nay.,9,9-9,test
+kiểm tra quá trình đóng BHXH,Xin hướng dẫn giúp tôi.,9,9-9,test
+kiểm tra quá trình đóng BHXH,Cần hỗ trợ trong giờ làm việc.,9,9-9,test
+kiểm tra quá trình đóng BHXH,Nhờ bộ phận phụ trách kiểm tra.,9,9-9,test
+kiểm tra quá trình đóng BHXH,Tôi gửi yêu cầu qua hệ thống.,9,9-9,test
+kiểm tra quá trình đóng BHXH,Mong nhận được hướng dẫn.,9,9-9,test
+kiểm tra quá trình đóng BHXH,Vui lòng hỗ trợ khi có thể.,9,9-9,test
+kiểm tra quá trình đóng BHXH,Nhân viên cần được hỗ trợ.,9,9-9,test
+kiểm tra quá trình đóng BHXH,Xin kiểm tra và phản hồi.,9,9-9,test
+hỏi số ngày nghỉ phép,Nhờ hỗ trợ tại phòng kinh doanh.,10,10-0,train
+hỏi số ngày nghỉ phép,Vấn đề phát sinh hôm nay.,10,10-0,train
+hỏi số ngày nghỉ phép,Xin hướng dẫn giúp tôi.,10,10-0,train
+hỏi số ngày nghỉ phép,Cần hỗ trợ trong giờ làm việc.,10,10-0,train
+hỏi số ngày nghỉ phép,Nhờ bộ phận phụ trách kiểm tra.,10,10-0,train
+hỏi số ngày nghỉ phép,Tôi gửi yêu cầu qua hệ thống.,10,10-0,train
+hỏi số ngày nghỉ phép,Mong nhận được hướng dẫn.,10,10-0,train
+hỏi số ngày nghỉ phép,Vui lòng hỗ trợ khi có thể.,10,10-0,train
+hỏi số ngày nghỉ phép,Nhân viên cần được hỗ trợ.,10,10-0,train
+hỏi số ngày nghỉ phép,Xin kiểm tra và phản hồi.,10,10-0,train
+chính sách nghỉ năm,Nhờ hỗ trợ tại phòng kinh doanh.,10,10-1,train
+chính sách nghỉ năm,Vấn đề phát sinh hôm nay.,10,10-1,train
+chính sách nghỉ năm,Xin hướng dẫn giúp tôi.,10,10-1,train
+chính sách nghỉ năm,Cần hỗ trợ trong giờ làm việc.,10,10-1,train
+chính sách nghỉ năm,Nhờ bộ phận phụ trách kiểm tra.,10,10-1,train
+chính sách nghỉ năm,Tôi gửi yêu cầu qua hệ thống.,10,10-1,train
+chính sách nghỉ năm,Mong nhận được hướng dẫn.,10,10-1,train
+chính sách nghỉ năm,Vui lòng hỗ trợ khi có thể.,10,10-1,train
+chính sách nghỉ năm,Nhân viên cần được hỗ trợ.,10,10-1,train
+chính sách nghỉ năm,Xin kiểm tra và phản hồi.,10,10-1,train
+điều kiện nghỉ không lương,Nhờ hỗ trợ tại phòng kinh doanh.,10,10-2,train
+điều kiện nghỉ không lương,Vấn đề phát sinh hôm nay.,10,10-2,train
+điều kiện nghỉ không lương,Xin hướng dẫn giúp tôi.,10,10-2,train
+điều kiện nghỉ không lương,Cần hỗ trợ trong giờ làm việc.,10,10-2,train
+điều kiện nghỉ không lương,Nhờ bộ phận phụ trách kiểm tra.,10,10-2,train
+điều kiện nghỉ không lương,Tôi gửi yêu cầu qua hệ thống.,10,10-2,train
+điều kiện nghỉ không lương,Mong nhận được hướng dẫn.,10,10-2,train
+điều kiện nghỉ không lương,Vui lòng hỗ trợ khi có thể.,10,10-2,train
+điều kiện nghỉ không lương,Nhân viên cần được hỗ trợ.,10,10-2,train
+điều kiện nghỉ không lương,Xin kiểm tra và phản hồi.,10,10-2,train
+hỏi phép tồn cuối năm,Nhờ hỗ trợ tại phòng kinh doanh.,10,10-3,train
+hỏi phép tồn cuối năm,Vấn đề phát sinh hôm nay.,10,10-3,train
+hỏi phép tồn cuối năm,Xin hướng dẫn giúp tôi.,10,10-3,train
+hỏi phép tồn cuối năm,Cần hỗ trợ trong giờ làm việc.,10,10-3,train
+hỏi phép tồn cuối năm,Nhờ bộ phận phụ trách kiểm tra.,10,10-3,train
+hỏi phép tồn cuối năm,Tôi gửi yêu cầu qua hệ thống.,10,10-3,train
+hỏi phép tồn cuối năm,Mong nhận được hướng dẫn.,10,10-3,train
+hỏi phép tồn cuối năm,Vui lòng hỗ trợ khi có thể.,10,10-3,train
+hỏi phép tồn cuối năm,Nhân viên cần được hỗ trợ.,10,10-3,train
+hỏi phép tồn cuối năm,Xin kiểm tra và phản hồi.,10,10-3,train
+quy định nghỉ việc riêng,Nhờ hỗ trợ tại phòng kinh doanh.,10,10-4,train
+quy định nghỉ việc riêng,Vấn đề phát sinh hôm nay.,10,10-4,train
+quy định nghỉ việc riêng,Xin hướng dẫn giúp tôi.,10,10-4,train
+quy định nghỉ việc riêng,Cần hỗ trợ trong giờ làm việc.,10,10-4,train
+quy định nghỉ việc riêng,Nhờ bộ phận phụ trách kiểm tra.,10,10-4,train
+quy định nghỉ việc riêng,Tôi gửi yêu cầu qua hệ thống.,10,10-4,train
+quy định nghỉ việc riêng,Mong nhận được hướng dẫn.,10,10-4,train
+quy định nghỉ việc riêng,Vui lòng hỗ trợ khi có thể.,10,10-4,train
+quy định nghỉ việc riêng,Nhân viên cần được hỗ trợ.,10,10-4,train
+quy định nghỉ việc riêng,Xin kiểm tra và phản hồi.,10,10-4,train
+thủ tục xin nghỉ phép,Nhờ hỗ trợ tại phòng kinh doanh.,10,10-5,train
+thủ tục xin nghỉ phép,Vấn đề phát sinh hôm nay.,10,10-5,train
+thủ tục xin nghỉ phép,Xin hướng dẫn giúp tôi.,10,10-5,train
+thủ tục xin nghỉ phép,Cần hỗ trợ trong giờ làm việc.,10,10-5,train
+thủ tục xin nghỉ phép,Nhờ bộ phận phụ trách kiểm tra.,10,10-5,train
+thủ tục xin nghỉ phép,Tôi gửi yêu cầu qua hệ thống.,10,10-5,train
+thủ tục xin nghỉ phép,Mong nhận được hướng dẫn.,10,10-5,train
+thủ tục xin nghỉ phép,Vui lòng hỗ trợ khi có thể.,10,10-5,train
+thủ tục xin nghỉ phép,Nhân viên cần được hỗ trợ.,10,10-5,train
+thủ tục xin nghỉ phép,Xin kiểm tra và phản hồi.,10,10-5,train
+hỏi chế độ nghỉ lễ,Nhờ hỗ trợ tại phòng kinh doanh.,10,10-6,train
+hỏi chế độ nghỉ lễ,Vấn đề phát sinh hôm nay.,10,10-6,train
+hỏi chế độ nghỉ lễ,Xin hướng dẫn giúp tôi.,10,10-6,train
+hỏi chế độ nghỉ lễ,Cần hỗ trợ trong giờ làm việc.,10,10-6,train
+hỏi chế độ nghỉ lễ,Nhờ bộ phận phụ trách kiểm tra.,10,10-6,train
+hỏi chế độ nghỉ lễ,Tôi gửi yêu cầu qua hệ thống.,10,10-6,train
+hỏi chế độ nghỉ lễ,Mong nhận được hướng dẫn.,10,10-6,train
+hỏi chế độ nghỉ lễ,Vui lòng hỗ trợ khi có thể.,10,10-6,train
+hỏi chế độ nghỉ lễ,Nhân viên cần được hỗ trợ.,10,10-6,train
+hỏi chế độ nghỉ lễ,Xin kiểm tra và phản hồi.,10,10-6,train
+tra cứu ngày phép còn lại,Nhờ hỗ trợ tại phòng kinh doanh.,10,10-7,validation
+tra cứu ngày phép còn lại,Vấn đề phát sinh hôm nay.,10,10-7,validation
+tra cứu ngày phép còn lại,Xin hướng dẫn giúp tôi.,10,10-7,validation
+tra cứu ngày phép còn lại,Cần hỗ trợ trong giờ làm việc.,10,10-7,validation
+tra cứu ngày phép còn lại,Nhờ bộ phận phụ trách kiểm tra.,10,10-7,validation
+tra cứu ngày phép còn lại,Tôi gửi yêu cầu qua hệ thống.,10,10-7,validation
+tra cứu ngày phép còn lại,Mong nhận được hướng dẫn.,10,10-7,validation
+tra cứu ngày phép còn lại,Vui lòng hỗ trợ khi có thể.,10,10-7,validation
+tra cứu ngày phép còn lại,Nhân viên cần được hỗ trợ.,10,10-7,validation
+tra cứu ngày phép còn lại,Xin kiểm tra và phản hồi.,10,10-7,validation
+quy định nghỉ phép năm,Nhờ hỗ trợ tại phòng kinh doanh.,10,10-8,test
+quy định nghỉ phép năm,Vấn đề phát sinh hôm nay.,10,10-8,test
+quy định nghỉ phép năm,Xin hướng dẫn giúp tôi.,10,10-8,test
+quy định nghỉ phép năm,Cần hỗ trợ trong giờ làm việc.,10,10-8,test
+quy định nghỉ phép năm,Nhờ bộ phận phụ trách kiểm tra.,10,10-8,test
+quy định nghỉ phép năm,Tôi gửi yêu cầu qua hệ thống.,10,10-8,test
+quy định nghỉ phép năm,Mong nhận được hướng dẫn.,10,10-8,test
+quy định nghỉ phép năm,Vui lòng hỗ trợ khi có thể.,10,10-8,test
+quy định nghỉ phép năm,Nhân viên cần được hỗ trợ.,10,10-8,test
+quy định nghỉ phép năm,Xin kiểm tra và phản hồi.,10,10-8,test
+hỏi cách tính phép,Nhờ hỗ trợ tại phòng kinh doanh.,10,10-9,test
+hỏi cách tính phép,Vấn đề phát sinh hôm nay.,10,10-9,test
+hỏi cách tính phép,Xin hướng dẫn giúp tôi.,10,10-9,test
+hỏi cách tính phép,Cần hỗ trợ trong giờ làm việc.,10,10-9,test
+hỏi cách tính phép,Nhờ bộ phận phụ trách kiểm tra.,10,10-9,test
+hỏi cách tính phép,Tôi gửi yêu cầu qua hệ thống.,10,10-9,test
+hỏi cách tính phép,Mong nhận được hướng dẫn.,10,10-9,test
+hỏi cách tính phép,Vui lòng hỗ trợ khi có thể.,10,10-9,test
+hỏi cách tính phép,Nhân viên cần được hỗ trợ.,10,10-9,test
+hỏi cách tính phép,Xin kiểm tra và phản hồi.,10,10-9,test
+thanh toán hóa đơn mua hàng,Nhờ hỗ trợ tại phòng kinh doanh.,11,11-0,train
+thanh toán hóa đơn mua hàng,Vấn đề phát sinh hôm nay.,11,11-0,train
+thanh toán hóa đơn mua hàng,Xin hướng dẫn giúp tôi.,11,11-0,train
+thanh toán hóa đơn mua hàng,Cần hỗ trợ trong giờ làm việc.,11,11-0,train
+thanh toán hóa đơn mua hàng,Nhờ bộ phận phụ trách kiểm tra.,11,11-0,train
+thanh toán hóa đơn mua hàng,Tôi gửi yêu cầu qua hệ thống.,11,11-0,train
+thanh toán hóa đơn mua hàng,Mong nhận được hướng dẫn.,11,11-0,train
+thanh toán hóa đơn mua hàng,Vui lòng hỗ trợ khi có thể.,11,11-0,train
+thanh toán hóa đơn mua hàng,Nhân viên cần được hỗ trợ.,11,11-0,train
+thanh toán hóa đơn mua hàng,Xin kiểm tra và phản hồi.,11,11-0,train
+đề nghị chi trả nhà cung cấp,Nhờ hỗ trợ tại phòng kinh doanh.,11,11-1,train
+đề nghị chi trả nhà cung cấp,Vấn đề phát sinh hôm nay.,11,11-1,train
+đề nghị chi trả nhà cung cấp,Xin hướng dẫn giúp tôi.,11,11-1,train
+đề nghị chi trả nhà cung cấp,Cần hỗ trợ trong giờ làm việc.,11,11-1,train
+đề nghị chi trả nhà cung cấp,Nhờ bộ phận phụ trách kiểm tra.,11,11-1,train
+đề nghị chi trả nhà cung cấp,Tôi gửi yêu cầu qua hệ thống.,11,11-1,train
+đề nghị chi trả nhà cung cấp,Mong nhận được hướng dẫn.,11,11-1,train
+đề nghị chi trả nhà cung cấp,Vui lòng hỗ trợ khi có thể.,11,11-1,train
+đề nghị chi trả nhà cung cấp,Nhân viên cần được hỗ trợ.,11,11-1,train
+đề nghị chi trả nhà cung cấp,Xin kiểm tra và phản hồi.,11,11-1,train
+hỏi thủ tục thanh toán,Nhờ hỗ trợ tại phòng kinh doanh.,11,11-2,train
+hỏi thủ tục thanh toán,Vấn đề phát sinh hôm nay.,11,11-2,train
+hỏi thủ tục thanh toán,Xin hướng dẫn giúp tôi.,11,11-2,train
+hỏi thủ tục thanh toán,Cần hỗ trợ trong giờ làm việc.,11,11-2,train
+hỏi thủ tục thanh toán,Nhờ bộ phận phụ trách kiểm tra.,11,11-2,train
+hỏi thủ tục thanh toán,Tôi gửi yêu cầu qua hệ thống.,11,11-2,train
+hỏi thủ tục thanh toán,Mong nhận được hướng dẫn.,11,11-2,train
+hỏi thủ tục thanh toán,Vui lòng hỗ trợ khi có thể.,11,11-2,train
+hỏi thủ tục thanh toán,Nhân viên cần được hỗ trợ.,11,11-2,train
+hỏi thủ tục thanh toán,Xin kiểm tra và phản hồi.,11,11-2,train
+thanh toán tiền dịch vụ,Nhờ hỗ trợ tại phòng kinh doanh.,11,11-3,train
+thanh toán tiền dịch vụ,Vấn đề phát sinh hôm nay.,11,11-3,train
+thanh toán tiền dịch vụ,Xin hướng dẫn giúp tôi.,11,11-3,train
+thanh toán tiền dịch vụ,Cần hỗ trợ trong giờ làm việc.,11,11-3,train
+thanh toán tiền dịch vụ,Nhờ bộ phận phụ trách kiểm tra.,11,11-3,train
+thanh toán tiền dịch vụ,Tôi gửi yêu cầu qua hệ thống.,11,11-3,train
+thanh toán tiền dịch vụ,Mong nhận được hướng dẫn.,11,11-3,train
+thanh toán tiền dịch vụ,Vui lòng hỗ trợ khi có thể.,11,11-3,train
+thanh toán tiền dịch vụ,Nhân viên cần được hỗ trợ.,11,11-3,train
+thanh toán tiền dịch vụ,Xin kiểm tra và phản hồi.,11,11-3,train
+kiểm tra chứng từ chi phí,Nhờ hỗ trợ tại phòng kinh doanh.,11,11-4,train
+kiểm tra chứng từ chi phí,Vấn đề phát sinh hôm nay.,11,11-4,train
+kiểm tra chứng từ chi phí,Xin hướng dẫn giúp tôi.,11,11-4,train
+kiểm tra chứng từ chi phí,Cần hỗ trợ trong giờ làm việc.,11,11-4,train
+kiểm tra chứng từ chi phí,Nhờ bộ phận phụ trách kiểm tra.,11,11-4,train
+kiểm tra chứng từ chi phí,Tôi gửi yêu cầu qua hệ thống.,11,11-4,train
+kiểm tra chứng từ chi phí,Mong nhận được hướng dẫn.,11,11-4,train
+kiểm tra chứng từ chi phí,Vui lòng hỗ trợ khi có thể.,11,11-4,train
+kiểm tra chứng từ chi phí,Nhân viên cần được hỗ trợ.,11,11-4,train
+kiểm tra chứng từ chi phí,Xin kiểm tra và phản hồi.,11,11-4,train
+đề nghị thanh toán hóa đơn,Nhờ hỗ trợ tại phòng kinh doanh.,11,11-5,train
+đề nghị thanh toán hóa đơn,Vấn đề phát sinh hôm nay.,11,11-5,train
+đề nghị thanh toán hóa đơn,Xin hướng dẫn giúp tôi.,11,11-5,train
+đề nghị thanh toán hóa đơn,Cần hỗ trợ trong giờ làm việc.,11,11-5,train
+đề nghị thanh toán hóa đơn,Nhờ bộ phận phụ trách kiểm tra.,11,11-5,train
+đề nghị thanh toán hóa đơn,Tôi gửi yêu cầu qua hệ thống.,11,11-5,train
+đề nghị thanh toán hóa đơn,Mong nhận được hướng dẫn.,11,11-5,train
+đề nghị thanh toán hóa đơn,Vui lòng hỗ trợ khi có thể.,11,11-5,train
+đề nghị thanh toán hóa đơn,Nhân viên cần được hỗ trợ.,11,11-5,train
+đề nghị thanh toán hóa đơn,Xin kiểm tra và phản hồi.,11,11-5,train
+hỏi hồ sơ chi trả,Nhờ hỗ trợ tại phòng kinh doanh.,11,11-6,train
+hỏi hồ sơ chi trả,Vấn đề phát sinh hôm nay.,11,11-6,train
+hỏi hồ sơ chi trả,Xin hướng dẫn giúp tôi.,11,11-6,train
+hỏi hồ sơ chi trả,Cần hỗ trợ trong giờ làm việc.,11,11-6,train
+hỏi hồ sơ chi trả,Nhờ bộ phận phụ trách kiểm tra.,11,11-6,train
+hỏi hồ sơ chi trả,Tôi gửi yêu cầu qua hệ thống.,11,11-6,train
+hỏi hồ sơ chi trả,Mong nhận được hướng dẫn.,11,11-6,train
+hỏi hồ sơ chi trả,Vui lòng hỗ trợ khi có thể.,11,11-6,train
+hỏi hồ sơ chi trả,Nhân viên cần được hỗ trợ.,11,11-6,train
+hỏi hồ sơ chi trả,Xin kiểm tra và phản hồi.,11,11-6,train
+thanh toán chi phí văn phòng,Nhờ hỗ trợ tại phòng kinh doanh.,11,11-7,validation
+thanh toán chi phí văn phòng,Vấn đề phát sinh hôm nay.,11,11-7,validation
+thanh toán chi phí văn phòng,Xin hướng dẫn giúp tôi.,11,11-7,validation
+thanh toán chi phí văn phòng,Cần hỗ trợ trong giờ làm việc.,11,11-7,validation
+thanh toán chi phí văn phòng,Nhờ bộ phận phụ trách kiểm tra.,11,11-7,validation
+thanh toán chi phí văn phòng,Tôi gửi yêu cầu qua hệ thống.,11,11-7,validation
+thanh toán chi phí văn phòng,Mong nhận được hướng dẫn.,11,11-7,validation
+thanh toán chi phí văn phòng,Vui lòng hỗ trợ khi có thể.,11,11-7,validation
+thanh toán chi phí văn phòng,Nhân viên cần được hỗ trợ.,11,11-7,validation
+thanh toán chi phí văn phòng,Xin kiểm tra và phản hồi.,11,11-7,validation
+kiểm tra tiến độ thanh toán,Nhờ hỗ trợ tại phòng kinh doanh.,11,11-8,test
+kiểm tra tiến độ thanh toán,Vấn đề phát sinh hôm nay.,11,11-8,test
+kiểm tra tiến độ thanh toán,Xin hướng dẫn giúp tôi.,11,11-8,test
+kiểm tra tiến độ thanh toán,Cần hỗ trợ trong giờ làm việc.,11,11-8,test
+kiểm tra tiến độ thanh toán,Nhờ bộ phận phụ trách kiểm tra.,11,11-8,test
+kiểm tra tiến độ thanh toán,Tôi gửi yêu cầu qua hệ thống.,11,11-8,test
+kiểm tra tiến độ thanh toán,Mong nhận được hướng dẫn.,11,11-8,test
+kiểm tra tiến độ thanh toán,Vui lòng hỗ trợ khi có thể.,11,11-8,test
+kiểm tra tiến độ thanh toán,Nhân viên cần được hỗ trợ.,11,11-8,test
+kiểm tra tiến độ thanh toán,Xin kiểm tra và phản hồi.,11,11-8,test
+yêu cầu chi trả chi phí,Nhờ hỗ trợ tại phòng kinh doanh.,11,11-9,test
+yêu cầu chi trả chi phí,Vấn đề phát sinh hôm nay.,11,11-9,test
+yêu cầu chi trả chi phí,Xin hướng dẫn giúp tôi.,11,11-9,test
+yêu cầu chi trả chi phí,Cần hỗ trợ trong giờ làm việc.,11,11-9,test
+yêu cầu chi trả chi phí,Nhờ bộ phận phụ trách kiểm tra.,11,11-9,test
+yêu cầu chi trả chi phí,Tôi gửi yêu cầu qua hệ thống.,11,11-9,test
+yêu cầu chi trả chi phí,Mong nhận được hướng dẫn.,11,11-9,test
+yêu cầu chi trả chi phí,Vui lòng hỗ trợ khi có thể.,11,11-9,test
+yêu cầu chi trả chi phí,Nhân viên cần được hỗ trợ.,11,11-9,test
+yêu cầu chi trả chi phí,Xin kiểm tra và phản hồi.,11,11-9,test
+quyết toán công tác phí,Nhờ hỗ trợ tại phòng kinh doanh.,12,12-0,train
+quyết toán công tác phí,Vấn đề phát sinh hôm nay.,12,12-0,train
+quyết toán công tác phí,Xin hướng dẫn giúp tôi.,12,12-0,train
+quyết toán công tác phí,Cần hỗ trợ trong giờ làm việc.,12,12-0,train
+quyết toán công tác phí,Nhờ bộ phận phụ trách kiểm tra.,12,12-0,train
+quyết toán công tác phí,Tôi gửi yêu cầu qua hệ thống.,12,12-0,train
+quyết toán công tác phí,Mong nhận được hướng dẫn.,12,12-0,train
+quyết toán công tác phí,Vui lòng hỗ trợ khi có thể.,12,12-0,train
+quyết toán công tác phí,Nhân viên cần được hỗ trợ.,12,12-0,train
+quyết toán công tác phí,Xin kiểm tra và phản hồi.,12,12-0,train
+hoàn ứng chuyến công tác,Nhờ hỗ trợ tại phòng kinh doanh.,12,12-1,train
+hoàn ứng chuyến công tác,Vấn đề phát sinh hôm nay.,12,12-1,train
+hoàn ứng chuyến công tác,Xin hướng dẫn giúp tôi.,12,12-1,train
+hoàn ứng chuyến công tác,Cần hỗ trợ trong giờ làm việc.,12,12-1,train
+hoàn ứng chuyến công tác,Nhờ bộ phận phụ trách kiểm tra.,12,12-1,train
+hoàn ứng chuyến công tác,Tôi gửi yêu cầu qua hệ thống.,12,12-1,train
+hoàn ứng chuyến công tác,Mong nhận được hướng dẫn.,12,12-1,train
+hoàn ứng chuyến công tác,Vui lòng hỗ trợ khi có thể.,12,12-1,train
+hoàn ứng chuyến công tác,Nhân viên cần được hỗ trợ.,12,12-1,train
+hoàn ứng chuyến công tác,Xin kiểm tra và phản hồi.,12,12-1,train
+quyết toán tiền tạm ứng,Nhờ hỗ trợ tại phòng kinh doanh.,12,12-2,train
+quyết toán tiền tạm ứng,Vấn đề phát sinh hôm nay.,12,12-2,train
+quyết toán tiền tạm ứng,Xin hướng dẫn giúp tôi.,12,12-2,train
+quyết toán tiền tạm ứng,Cần hỗ trợ trong giờ làm việc.,12,12-2,train
+quyết toán tiền tạm ứng,Nhờ bộ phận phụ trách kiểm tra.,12,12-2,train
+quyết toán tiền tạm ứng,Tôi gửi yêu cầu qua hệ thống.,12,12-2,train
+quyết toán tiền tạm ứng,Mong nhận được hướng dẫn.,12,12-2,train
+quyết toán tiền tạm ứng,Vui lòng hỗ trợ khi có thể.,12,12-2,train
+quyết toán tiền tạm ứng,Nhân viên cần được hỗ trợ.,12,12-2,train
+quyết toán tiền tạm ứng,Xin kiểm tra và phản hồi.,12,12-2,train
+hỏi hồ sơ quyết toán,Nhờ hỗ trợ tại phòng kinh doanh.,12,12-3,train
+hỏi hồ sơ quyết toán,Vấn đề phát sinh hôm nay.,12,12-3,train
+hỏi hồ sơ quyết toán,Xin hướng dẫn giúp tôi.,12,12-3,train
+hỏi hồ sơ quyết toán,Cần hỗ trợ trong giờ làm việc.,12,12-3,train
+hỏi hồ sơ quyết toán,Nhờ bộ phận phụ trách kiểm tra.,12,12-3,train
+hỏi hồ sơ quyết toán,Tôi gửi yêu cầu qua hệ thống.,12,12-3,train
+hỏi hồ sơ quyết toán,Mong nhận được hướng dẫn.,12,12-3,train
+hỏi hồ sơ quyết toán,Vui lòng hỗ trợ khi có thể.,12,12-3,train
+hỏi hồ sơ quyết toán,Nhân viên cần được hỗ trợ.,12,12-3,train
+hỏi hồ sơ quyết toán,Xin kiểm tra và phản hồi.,12,12-3,train
+đối chiếu chi phí công tác,Nhờ hỗ trợ tại phòng kinh doanh.,12,12-4,train
+đối chiếu chi phí công tác,Vấn đề phát sinh hôm nay.,12,12-4,train
+đối chiếu chi phí công tác,Xin hướng dẫn giúp tôi.,12,12-4,train
+đối chiếu chi phí công tác,Cần hỗ trợ trong giờ làm việc.,12,12-4,train
+đối chiếu chi phí công tác,Nhờ bộ phận phụ trách kiểm tra.,12,12-4,train
+đối chiếu chi phí công tác,Tôi gửi yêu cầu qua hệ thống.,12,12-4,train
+đối chiếu chi phí công tác,Mong nhận được hướng dẫn.,12,12-4,train
+đối chiếu chi phí công tác,Vui lòng hỗ trợ khi có thể.,12,12-4,train
+đối chiếu chi phí công tác,Nhân viên cần được hỗ trợ.,12,12-4,train
+đối chiếu chi phí công tác,Xin kiểm tra và phản hồi.,12,12-4,train
+nộp chứng từ hoàn ứng,Nhờ hỗ trợ tại phòng kinh doanh.,12,12-5,train
+nộp chứng từ hoàn ứng,Vấn đề phát sinh hôm nay.,12,12-5,train
+nộp chứng từ hoàn ứng,Xin hướng dẫn giúp tôi.,12,12-5,train
+nộp chứng từ hoàn ứng,Cần hỗ trợ trong giờ làm việc.,12,12-5,train
+nộp chứng từ hoàn ứng,Nhờ bộ phận phụ trách kiểm tra.,12,12-5,train
+nộp chứng từ hoàn ứng,Tôi gửi yêu cầu qua hệ thống.,12,12-5,train
+nộp chứng từ hoàn ứng,Mong nhận được hướng dẫn.,12,12-5,train
+nộp chứng từ hoàn ứng,Vui lòng hỗ trợ khi có thể.,12,12-5,train
+nộp chứng từ hoàn ứng,Nhân viên cần được hỗ trợ.,12,12-5,train
+nộp chứng từ hoàn ứng,Xin kiểm tra và phản hồi.,12,12-5,train
+quyết toán chi phí đi lại,Nhờ hỗ trợ tại phòng kinh doanh.,12,12-6,train
+quyết toán chi phí đi lại,Vấn đề phát sinh hôm nay.,12,12-6,train
+quyết toán chi phí đi lại,Xin hướng dẫn giúp tôi.,12,12-6,train
+quyết toán chi phí đi lại,Cần hỗ trợ trong giờ làm việc.,12,12-6,train
+quyết toán chi phí đi lại,Nhờ bộ phận phụ trách kiểm tra.,12,12-6,train
+quyết toán chi phí đi lại,Tôi gửi yêu cầu qua hệ thống.,12,12-6,train
+quyết toán chi phí đi lại,Mong nhận được hướng dẫn.,12,12-6,train
+quyết toán chi phí đi lại,Vui lòng hỗ trợ khi có thể.,12,12-6,train
+quyết toán chi phí đi lại,Nhân viên cần được hỗ trợ.,12,12-6,train
+quyết toán chi phí đi lại,Xin kiểm tra và phản hồi.,12,12-6,train
+hỏi hạn quyết toán,Nhờ hỗ trợ tại phòng kinh doanh.,12,12-7,validation
+hỏi hạn quyết toán,Vấn đề phát sinh hôm nay.,12,12-7,validation
+hỏi hạn quyết toán,Xin hướng dẫn giúp tôi.,12,12-7,validation
+hỏi hạn quyết toán,Cần hỗ trợ trong giờ làm việc.,12,12-7,validation
+hỏi hạn quyết toán,Nhờ bộ phận phụ trách kiểm tra.,12,12-7,validation
+hỏi hạn quyết toán,Tôi gửi yêu cầu qua hệ thống.,12,12-7,validation
+hỏi hạn quyết toán,Mong nhận được hướng dẫn.,12,12-7,validation
+hỏi hạn quyết toán,Vui lòng hỗ trợ khi có thể.,12,12-7,validation
+hỏi hạn quyết toán,Nhân viên cần được hỗ trợ.,12,12-7,validation
+hỏi hạn quyết toán,Xin kiểm tra và phản hồi.,12,12-7,validation
+hoàn tất quyết toán chuyến đi,Nhờ hỗ trợ tại phòng kinh doanh.,12,12-8,test
+hoàn tất quyết toán chuyến đi,Vấn đề phát sinh hôm nay.,12,12-8,test
+hoàn tất quyết toán chuyến đi,Xin hướng dẫn giúp tôi.,12,12-8,test
+hoàn tất quyết toán chuyến đi,Cần hỗ trợ trong giờ làm việc.,12,12-8,test
+hoàn tất quyết toán chuyến đi,Nhờ bộ phận phụ trách kiểm tra.,12,12-8,test
+hoàn tất quyết toán chuyến đi,Tôi gửi yêu cầu qua hệ thống.,12,12-8,test
+hoàn tất quyết toán chuyến đi,Mong nhận được hướng dẫn.,12,12-8,test
+hoàn tất quyết toán chuyến đi,Vui lòng hỗ trợ khi có thể.,12,12-8,test
+hoàn tất quyết toán chuyến đi,Nhân viên cần được hỗ trợ.,12,12-8,test
+hoàn tất quyết toán chuyến đi,Xin kiểm tra và phản hồi.,12,12-8,test
+quyết toán khoản ứng trước,Nhờ hỗ trợ tại phòng kinh doanh.,12,12-9,test
+quyết toán khoản ứng trước,Vấn đề phát sinh hôm nay.,12,12-9,test
+quyết toán khoản ứng trước,Xin hướng dẫn giúp tôi.,12,12-9,test
+quyết toán khoản ứng trước,Cần hỗ trợ trong giờ làm việc.,12,12-9,test
+quyết toán khoản ứng trước,Nhờ bộ phận phụ trách kiểm tra.,12,12-9,test
+quyết toán khoản ứng trước,Tôi gửi yêu cầu qua hệ thống.,12,12-9,test
+quyết toán khoản ứng trước,Mong nhận được hướng dẫn.,12,12-9,test
+quyết toán khoản ứng trước,Vui lòng hỗ trợ khi có thể.,12,12-9,test
+quyết toán khoản ứng trước,Nhân viên cần được hỗ trợ.,12,12-9,test
+quyết toán khoản ứng trước,Xin kiểm tra và phản hồi.,12,12-9,test
+cấp giấy in A4,Nhờ hỗ trợ tại phòng kinh doanh.,13,13-0,train
+cấp giấy in A4,Vấn đề phát sinh hôm nay.,13,13-0,train
+cấp giấy in A4,Xin hướng dẫn giúp tôi.,13,13-0,train
+cấp giấy in A4,Cần hỗ trợ trong giờ làm việc.,13,13-0,train
+cấp giấy in A4,Nhờ bộ phận phụ trách kiểm tra.,13,13-0,train
+cấp giấy in A4,Tôi gửi yêu cầu qua hệ thống.,13,13-0,train
+cấp giấy in A4,Mong nhận được hướng dẫn.,13,13-0,train
+cấp giấy in A4,Vui lòng hỗ trợ khi có thể.,13,13-0,train
+cấp giấy in A4,Nhân viên cần được hỗ trợ.,13,13-0,train
+cấp giấy in A4,Xin kiểm tra và phản hồi.,13,13-0,train
+xin bút bi,Nhờ hỗ trợ tại phòng kinh doanh.,13,13-1,train
+xin bút bi,Vấn đề phát sinh hôm nay.,13,13-1,train
+xin bút bi,Xin hướng dẫn giúp tôi.,13,13-1,train
+xin bút bi,Cần hỗ trợ trong giờ làm việc.,13,13-1,train
+xin bút bi,Nhờ bộ phận phụ trách kiểm tra.,13,13-1,train
+xin bút bi,Tôi gửi yêu cầu qua hệ thống.,13,13-1,train
+xin bút bi,Mong nhận được hướng dẫn.,13,13-1,train
+xin bút bi,Vui lòng hỗ trợ khi có thể.,13,13-1,train
+xin bút bi,Nhân viên cần được hỗ trợ.,13,13-1,train
+xin bút bi,Xin kiểm tra và phản hồi.,13,13-1,train
+cấp thêm sổ tay,Nhờ hỗ trợ tại phòng kinh doanh.,13,13-2,train
+cấp thêm sổ tay,Vấn đề phát sinh hôm nay.,13,13-2,train
+cấp thêm sổ tay,Xin hướng dẫn giúp tôi.,13,13-2,train
+cấp thêm sổ tay,Cần hỗ trợ trong giờ làm việc.,13,13-2,train
+cấp thêm sổ tay,Nhờ bộ phận phụ trách kiểm tra.,13,13-2,train
+cấp thêm sổ tay,Tôi gửi yêu cầu qua hệ thống.,13,13-2,train
+cấp thêm sổ tay,Mong nhận được hướng dẫn.,13,13-2,train
+cấp thêm sổ tay,Vui lòng hỗ trợ khi có thể.,13,13-2,train
+cấp thêm sổ tay,Nhân viên cần được hỗ trợ.,13,13-2,train
+cấp thêm sổ tay,Xin kiểm tra và phản hồi.,13,13-2,train
+đề nghị cấp kẹp giấy,Nhờ hỗ trợ tại phòng kinh doanh.,13,13-3,train
+đề nghị cấp kẹp giấy,Vấn đề phát sinh hôm nay.,13,13-3,train
+đề nghị cấp kẹp giấy,Xin hướng dẫn giúp tôi.,13,13-3,train
+đề nghị cấp kẹp giấy,Cần hỗ trợ trong giờ làm việc.,13,13-3,train
+đề nghị cấp kẹp giấy,Nhờ bộ phận phụ trách kiểm tra.,13,13-3,train
+đề nghị cấp kẹp giấy,Tôi gửi yêu cầu qua hệ thống.,13,13-3,train
+đề nghị cấp kẹp giấy,Mong nhận được hướng dẫn.,13,13-3,train
+đề nghị cấp kẹp giấy,Vui lòng hỗ trợ khi có thể.,13,13-3,train
+đề nghị cấp kẹp giấy,Nhân viên cần được hỗ trợ.,13,13-3,train
+đề nghị cấp kẹp giấy,Xin kiểm tra và phản hồi.,13,13-3,train
+xin bìa hồ sơ,Nhờ hỗ trợ tại phòng kinh doanh.,13,13-4,train
+xin bìa hồ sơ,Vấn đề phát sinh hôm nay.,13,13-4,train
+xin bìa hồ sơ,Xin hướng dẫn giúp tôi.,13,13-4,train
+xin bìa hồ sơ,Cần hỗ trợ trong giờ làm việc.,13,13-4,train
+xin bìa hồ sơ,Nhờ bộ phận phụ trách kiểm tra.,13,13-4,train
+xin bìa hồ sơ,Tôi gửi yêu cầu qua hệ thống.,13,13-4,train
+xin bìa hồ sơ,Mong nhận được hướng dẫn.,13,13-4,train
+xin bìa hồ sơ,Vui lòng hỗ trợ khi có thể.,13,13-4,train
+xin bìa hồ sơ,Nhân viên cần được hỗ trợ.,13,13-4,train
+xin bìa hồ sơ,Xin kiểm tra và phản hồi.,13,13-4,train
+cấp văn phòng phẩm,Nhờ hỗ trợ tại phòng kinh doanh.,13,13-5,train
+cấp văn phòng phẩm,Vấn đề phát sinh hôm nay.,13,13-5,train
+cấp văn phòng phẩm,Xin hướng dẫn giúp tôi.,13,13-5,train
+cấp văn phòng phẩm,Cần hỗ trợ trong giờ làm việc.,13,13-5,train
+cấp văn phòng phẩm,Nhờ bộ phận phụ trách kiểm tra.,13,13-5,train
+cấp văn phòng phẩm,Tôi gửi yêu cầu qua hệ thống.,13,13-5,train
+cấp văn phòng phẩm,Mong nhận được hướng dẫn.,13,13-5,train
+cấp văn phòng phẩm,Vui lòng hỗ trợ khi có thể.,13,13-5,train
+cấp văn phòng phẩm,Nhân viên cần được hỗ trợ.,13,13-5,train
+cấp văn phòng phẩm,Xin kiểm tra và phản hồi.,13,13-5,train
+bổ sung phong bì,Nhờ hỗ trợ tại phòng kinh doanh.,13,13-6,train
+bổ sung phong bì,Vấn đề phát sinh hôm nay.,13,13-6,train
+bổ sung phong bì,Xin hướng dẫn giúp tôi.,13,13-6,train
+bổ sung phong bì,Cần hỗ trợ trong giờ làm việc.,13,13-6,train
+bổ sung phong bì,Nhờ bộ phận phụ trách kiểm tra.,13,13-6,train
+bổ sung phong bì,Tôi gửi yêu cầu qua hệ thống.,13,13-6,train
+bổ sung phong bì,Mong nhận được hướng dẫn.,13,13-6,train
+bổ sung phong bì,Vui lòng hỗ trợ khi có thể.,13,13-6,train
+bổ sung phong bì,Nhân viên cần được hỗ trợ.,13,13-6,train
+bổ sung phong bì,Xin kiểm tra và phản hồi.,13,13-6,train
+xin ghim giấy,Nhờ hỗ trợ tại phòng kinh doanh.,13,13-7,validation
+xin ghim giấy,Vấn đề phát sinh hôm nay.,13,13-7,validation
+xin ghim giấy,Xin hướng dẫn giúp tôi.,13,13-7,validation
+xin ghim giấy,Cần hỗ trợ trong giờ làm việc.,13,13-7,validation
+xin ghim giấy,Nhờ bộ phận phụ trách kiểm tra.,13,13-7,validation
+xin ghim giấy,Tôi gửi yêu cầu qua hệ thống.,13,13-7,validation
+xin ghim giấy,Mong nhận được hướng dẫn.,13,13-7,validation
+xin ghim giấy,Vui lòng hỗ trợ khi có thể.,13,13-7,validation
+xin ghim giấy,Nhân viên cần được hỗ trợ.,13,13-7,validation
+xin ghim giấy,Xin kiểm tra và phản hồi.,13,13-7,validation
+cấp giấy ghi chú,Nhờ hỗ trợ tại phòng kinh doanh.,13,13-8,test
+cấp giấy ghi chú,Vấn đề phát sinh hôm nay.,13,13-8,test
+cấp giấy ghi chú,Xin hướng dẫn giúp tôi.,13,13-8,test
+cấp giấy ghi chú,Cần hỗ trợ trong giờ làm việc.,13,13-8,test
+cấp giấy ghi chú,Nhờ bộ phận phụ trách kiểm tra.,13,13-8,test
+cấp giấy ghi chú,Tôi gửi yêu cầu qua hệ thống.,13,13-8,test
+cấp giấy ghi chú,Mong nhận được hướng dẫn.,13,13-8,test
+cấp giấy ghi chú,Vui lòng hỗ trợ khi có thể.,13,13-8,test
+cấp giấy ghi chú,Nhân viên cần được hỗ trợ.,13,13-8,test
+cấp giấy ghi chú,Xin kiểm tra và phản hồi.,13,13-8,test
+bổ sung dụng cụ văn phòng,Nhờ hỗ trợ tại phòng kinh doanh.,13,13-9,test
+bổ sung dụng cụ văn phòng,Vấn đề phát sinh hôm nay.,13,13-9,test
+bổ sung dụng cụ văn phòng,Xin hướng dẫn giúp tôi.,13,13-9,test
+bổ sung dụng cụ văn phòng,Cần hỗ trợ trong giờ làm việc.,13,13-9,test
+bổ sung dụng cụ văn phòng,Nhờ bộ phận phụ trách kiểm tra.,13,13-9,test
+bổ sung dụng cụ văn phòng,Tôi gửi yêu cầu qua hệ thống.,13,13-9,test
+bổ sung dụng cụ văn phòng,Mong nhận được hướng dẫn.,13,13-9,test
+bổ sung dụng cụ văn phòng,Vui lòng hỗ trợ khi có thể.,13,13-9,test
+bổ sung dụng cụ văn phòng,Nhân viên cần được hỗ trợ.,13,13-9,test
+bổ sung dụng cụ văn phòng,Xin kiểm tra và phản hồi.,13,13-9,test
+điều hòa không lạnh,Nhờ hỗ trợ tại phòng kinh doanh.,14,14-0,train
+điều hòa không lạnh,Vấn đề phát sinh hôm nay.,14,14-0,train
+điều hòa không lạnh,Xin hướng dẫn giúp tôi.,14,14-0,train
+điều hòa không lạnh,Cần hỗ trợ trong giờ làm việc.,14,14-0,train
+điều hòa không lạnh,Nhờ bộ phận phụ trách kiểm tra.,14,14-0,train
+điều hòa không lạnh,Tôi gửi yêu cầu qua hệ thống.,14,14-0,train
+điều hòa không lạnh,Mong nhận được hướng dẫn.,14,14-0,train
+điều hòa không lạnh,Vui lòng hỗ trợ khi có thể.,14,14-0,train
+điều hòa không lạnh,Nhân viên cần được hỗ trợ.,14,14-0,train
+điều hòa không lạnh,Xin kiểm tra và phản hồi.,14,14-0,train
+đèn phòng bị hỏng,Nhờ hỗ trợ tại phòng kinh doanh.,14,14-1,train
+đèn phòng bị hỏng,Vấn đề phát sinh hôm nay.,14,14-1,train
+đèn phòng bị hỏng,Xin hướng dẫn giúp tôi.,14,14-1,train
+đèn phòng bị hỏng,Cần hỗ trợ trong giờ làm việc.,14,14-1,train
+đèn phòng bị hỏng,Nhờ bộ phận phụ trách kiểm tra.,14,14-1,train
+đèn phòng bị hỏng,Tôi gửi yêu cầu qua hệ thống.,14,14-1,train
+đèn phòng bị hỏng,Mong nhận được hướng dẫn.,14,14-1,train
+đèn phòng bị hỏng,Vui lòng hỗ trợ khi có thể.,14,14-1,train
+đèn phòng bị hỏng,Nhân viên cần được hỗ trợ.,14,14-1,train
+đèn phòng bị hỏng,Xin kiểm tra và phản hồi.,14,14-1,train
+ghế văn phòng gãy,Nhờ hỗ trợ tại phòng kinh doanh.,14,14-2,train
+ghế văn phòng gãy,Vấn đề phát sinh hôm nay.,14,14-2,train
+ghế văn phòng gãy,Xin hướng dẫn giúp tôi.,14,14-2,train
+ghế văn phòng gãy,Cần hỗ trợ trong giờ làm việc.,14,14-2,train
+ghế văn phòng gãy,Nhờ bộ phận phụ trách kiểm tra.,14,14-2,train
+ghế văn phòng gãy,Tôi gửi yêu cầu qua hệ thống.,14,14-2,train
+ghế văn phòng gãy,Mong nhận được hướng dẫn.,14,14-2,train
+ghế văn phòng gãy,Vui lòng hỗ trợ khi có thể.,14,14-2,train
+ghế văn phòng gãy,Nhân viên cần được hỗ trợ.,14,14-2,train
+ghế văn phòng gãy,Xin kiểm tra và phản hồi.,14,14-2,train
+cửa phòng bị kẹt,Nhờ hỗ trợ tại phòng kinh doanh.,14,14-3,train
+cửa phòng bị kẹt,Vấn đề phát sinh hôm nay.,14,14-3,train
+cửa phòng bị kẹt,Xin hướng dẫn giúp tôi.,14,14-3,train
+cửa phòng bị kẹt,Cần hỗ trợ trong giờ làm việc.,14,14-3,train
+cửa phòng bị kẹt,Nhờ bộ phận phụ trách kiểm tra.,14,14-3,train
+cửa phòng bị kẹt,Tôi gửi yêu cầu qua hệ thống.,14,14-3,train
+cửa phòng bị kẹt,Mong nhận được hướng dẫn.,14,14-3,train
+cửa phòng bị kẹt,Vui lòng hỗ trợ khi có thể.,14,14-3,train
+cửa phòng bị kẹt,Nhân viên cần được hỗ trợ.,14,14-3,train
+cửa phòng bị kẹt,Xin kiểm tra và phản hồi.,14,14-3,train
+quạt trần không chạy,Nhờ hỗ trợ tại phòng kinh doanh.,14,14-4,train
+quạt trần không chạy,Vấn đề phát sinh hôm nay.,14,14-4,train
+quạt trần không chạy,Xin hướng dẫn giúp tôi.,14,14-4,train
+quạt trần không chạy,Cần hỗ trợ trong giờ làm việc.,14,14-4,train
+quạt trần không chạy,Nhờ bộ phận phụ trách kiểm tra.,14,14-4,train
+quạt trần không chạy,Tôi gửi yêu cầu qua hệ thống.,14,14-4,train
+quạt trần không chạy,Mong nhận được hướng dẫn.,14,14-4,train
+quạt trần không chạy,Vui lòng hỗ trợ khi có thể.,14,14-4,train
+quạt trần không chạy,Nhân viên cần được hỗ trợ.,14,14-4,train
+quạt trần không chạy,Xin kiểm tra và phản hồi.,14,14-4,train
+vòi nước bị rò,Nhờ hỗ trợ tại phòng kinh doanh.,14,14-5,train
+vòi nước bị rò,Vấn đề phát sinh hôm nay.,14,14-5,train
+vòi nước bị rò,Xin hướng dẫn giúp tôi.,14,14-5,train
+vòi nước bị rò,Cần hỗ trợ trong giờ làm việc.,14,14-5,train
+vòi nước bị rò,Nhờ bộ phận phụ trách kiểm tra.,14,14-5,train
+vòi nước bị rò,Tôi gửi yêu cầu qua hệ thống.,14,14-5,train
+vòi nước bị rò,Mong nhận được hướng dẫn.,14,14-5,train
+vòi nước bị rò,Vui lòng hỗ trợ khi có thể.,14,14-5,train
+vòi nước bị rò,Nhân viên cần được hỗ trợ.,14,14-5,train
+vòi nước bị rò,Xin kiểm tra và phản hồi.,14,14-5,train
+bàn làm việc hỏng,Nhờ hỗ trợ tại phòng kinh doanh.,14,14-6,train
+bàn làm việc hỏng,Vấn đề phát sinh hôm nay.,14,14-6,train
+bàn làm việc hỏng,Xin hướng dẫn giúp tôi.,14,14-6,train
+bàn làm việc hỏng,Cần hỗ trợ trong giờ làm việc.,14,14-6,train
+bàn làm việc hỏng,Nhờ bộ phận phụ trách kiểm tra.,14,14-6,train
+bàn làm việc hỏng,Tôi gửi yêu cầu qua hệ thống.,14,14-6,train
+bàn làm việc hỏng,Mong nhận được hướng dẫn.,14,14-6,train
+bàn làm việc hỏng,Vui lòng hỗ trợ khi có thể.,14,14-6,train
+bàn làm việc hỏng,Nhân viên cần được hỗ trợ.,14,14-6,train
+bàn làm việc hỏng,Xin kiểm tra và phản hồi.,14,14-6,train
+ổ điện bị lỏng,Nhờ hỗ trợ tại phòng kinh doanh.,14,14-7,validation
+ổ điện bị lỏng,Vấn đề phát sinh hôm nay.,14,14-7,validation
+ổ điện bị lỏng,Xin hướng dẫn giúp tôi.,14,14-7,validation
+ổ điện bị lỏng,Cần hỗ trợ trong giờ làm việc.,14,14-7,validation
+ổ điện bị lỏng,Nhờ bộ phận phụ trách kiểm tra.,14,14-7,validation
+ổ điện bị lỏng,Tôi gửi yêu cầu qua hệ thống.,14,14-7,validation
+ổ điện bị lỏng,Mong nhận được hướng dẫn.,14,14-7,validation
+ổ điện bị lỏng,Vui lòng hỗ trợ khi có thể.,14,14-7,validation
+ổ điện bị lỏng,Nhân viên cần được hỗ trợ.,14,14-7,validation
+ổ điện bị lỏng,Xin kiểm tra và phản hồi.,14,14-7,validation
+sửa điều hòa văn phòng,Nhờ hỗ trợ tại phòng kinh doanh.,14,14-8,test
+sửa điều hòa văn phòng,Vấn đề phát sinh hôm nay.,14,14-8,test
+sửa điều hòa văn phòng,Xin hướng dẫn giúp tôi.,14,14-8,test
+sửa điều hòa văn phòng,Cần hỗ trợ trong giờ làm việc.,14,14-8,test
+sửa điều hòa văn phòng,Nhờ bộ phận phụ trách kiểm tra.,14,14-8,test
+sửa điều hòa văn phòng,Tôi gửi yêu cầu qua hệ thống.,14,14-8,test
+sửa điều hòa văn phòng,Mong nhận được hướng dẫn.,14,14-8,test
+sửa điều hòa văn phòng,Vui lòng hỗ trợ khi có thể.,14,14-8,test
+sửa điều hòa văn phòng,Nhân viên cần được hỗ trợ.,14,14-8,test
+sửa điều hòa văn phòng,Xin kiểm tra và phản hồi.,14,14-8,test
+khóa cửa bị hỏng,Nhờ hỗ trợ tại phòng kinh doanh.,14,14-9,test
+khóa cửa bị hỏng,Vấn đề phát sinh hôm nay.,14,14-9,test
+khóa cửa bị hỏng,Xin hướng dẫn giúp tôi.,14,14-9,test
+khóa cửa bị hỏng,Cần hỗ trợ trong giờ làm việc.,14,14-9,test
+khóa cửa bị hỏng,Nhờ bộ phận phụ trách kiểm tra.,14,14-9,test
+khóa cửa bị hỏng,Tôi gửi yêu cầu qua hệ thống.,14,14-9,test
+khóa cửa bị hỏng,Mong nhận được hướng dẫn.,14,14-9,test
+khóa cửa bị hỏng,Vui lòng hỗ trợ khi có thể.,14,14-9,test
+khóa cửa bị hỏng,Nhân viên cần được hỗ trợ.,14,14-9,test
+khóa cửa bị hỏng,Xin kiểm tra và phản hồi.,14,14-9,test
+đặt phòng họp sáng mai,Nhờ hỗ trợ tại phòng kinh doanh.,15,15-0,train
+đặt phòng họp sáng mai,Vấn đề phát sinh hôm nay.,15,15-0,train
+đặt phòng họp sáng mai,Xin hướng dẫn giúp tôi.,15,15-0,train
+đặt phòng họp sáng mai,Cần hỗ trợ trong giờ làm việc.,15,15-0,train
+đặt phòng họp sáng mai,Nhờ bộ phận phụ trách kiểm tra.,15,15-0,train
+đặt phòng họp sáng mai,Tôi gửi yêu cầu qua hệ thống.,15,15-0,train
+đặt phòng họp sáng mai,Mong nhận được hướng dẫn.,15,15-0,train
+đặt phòng họp sáng mai,Vui lòng hỗ trợ khi có thể.,15,15-0,train
+đặt phòng họp sáng mai,Nhân viên cần được hỗ trợ.,15,15-0,train
+đặt phòng họp sáng mai,Xin kiểm tra và phản hồi.,15,15-0,train
+đăng ký phòng họp tầng hai,Nhờ hỗ trợ tại phòng kinh doanh.,15,15-1,train
+đăng ký phòng họp tầng hai,Vấn đề phát sinh hôm nay.,15,15-1,train
+đăng ký phòng họp tầng hai,Xin hướng dẫn giúp tôi.,15,15-1,train
+đăng ký phòng họp tầng hai,Cần hỗ trợ trong giờ làm việc.,15,15-1,train
+đăng ký phòng họp tầng hai,Nhờ bộ phận phụ trách kiểm tra.,15,15-1,train
+đăng ký phòng họp tầng hai,Tôi gửi yêu cầu qua hệ thống.,15,15-1,train
+đăng ký phòng họp tầng hai,Mong nhận được hướng dẫn.,15,15-1,train
+đăng ký phòng họp tầng hai,Vui lòng hỗ trợ khi có thể.,15,15-1,train
+đăng ký phòng họp tầng hai,Nhân viên cần được hỗ trợ.,15,15-1,train
+đăng ký phòng họp tầng hai,Xin kiểm tra và phản hồi.,15,15-1,train
+xin phòng họp cho nhóm,Nhờ hỗ trợ tại phòng kinh doanh.,15,15-2,train
+xin phòng họp cho nhóm,Vấn đề phát sinh hôm nay.,15,15-2,train
+xin phòng họp cho nhóm,Xin hướng dẫn giúp tôi.,15,15-2,train
+xin phòng họp cho nhóm,Cần hỗ trợ trong giờ làm việc.,15,15-2,train
+xin phòng họp cho nhóm,Nhờ bộ phận phụ trách kiểm tra.,15,15-2,train
+xin phòng họp cho nhóm,Tôi gửi yêu cầu qua hệ thống.,15,15-2,train
+xin phòng họp cho nhóm,Mong nhận được hướng dẫn.,15,15-2,train
+xin phòng họp cho nhóm,Vui lòng hỗ trợ khi có thể.,15,15-2,train
+xin phòng họp cho nhóm,Nhân viên cần được hỗ trợ.,15,15-2,train
+xin phòng họp cho nhóm,Xin kiểm tra và phản hồi.,15,15-2,train
+đặt lịch sử dụng phòng họp,Nhờ hỗ trợ tại phòng kinh doanh.,15,15-3,train
+đặt lịch sử dụng phòng họp,Vấn đề phát sinh hôm nay.,15,15-3,train
+đặt lịch sử dụng phòng họp,Xin hướng dẫn giúp tôi.,15,15-3,train
+đặt lịch sử dụng phòng họp,Cần hỗ trợ trong giờ làm việc.,15,15-3,train
+đặt lịch sử dụng phòng họp,Nhờ bộ phận phụ trách kiểm tra.,15,15-3,train
+đặt lịch sử dụng phòng họp,Tôi gửi yêu cầu qua hệ thống.,15,15-3,train
+đặt lịch sử dụng phòng họp,Mong nhận được hướng dẫn.,15,15-3,train
+đặt lịch sử dụng phòng họp,Vui lòng hỗ trợ khi có thể.,15,15-3,train
+đặt lịch sử dụng phòng họp,Nhân viên cần được hỗ trợ.,15,15-3,train
+đặt lịch sử dụng phòng họp,Xin kiểm tra và phản hồi.,15,15-3,train
+kiểm tra phòng họp trống,Nhờ hỗ trợ tại phòng kinh doanh.,15,15-4,train
+kiểm tra phòng họp trống,Vấn đề phát sinh hôm nay.,15,15-4,train
+kiểm tra phòng họp trống,Xin hướng dẫn giúp tôi.,15,15-4,train
+kiểm tra phòng họp trống,Cần hỗ trợ trong giờ làm việc.,15,15-4,train
+kiểm tra phòng họp trống,Nhờ bộ phận phụ trách kiểm tra.,15,15-4,train
+kiểm tra phòng họp trống,Tôi gửi yêu cầu qua hệ thống.,15,15-4,train
+kiểm tra phòng họp trống,Mong nhận được hướng dẫn.,15,15-4,train
+kiểm tra phòng họp trống,Vui lòng hỗ trợ khi có thể.,15,15-4,train
+kiểm tra phòng họp trống,Nhân viên cần được hỗ trợ.,15,15-4,train
+kiểm tra phòng họp trống,Xin kiểm tra và phản hồi.,15,15-4,train
+đổi lịch đặt phòng họp,Nhờ hỗ trợ tại phòng kinh doanh.,15,15-5,train
+đổi lịch đặt phòng họp,Vấn đề phát sinh hôm nay.,15,15-5,train
+đổi lịch đặt phòng họp,Xin hướng dẫn giúp tôi.,15,15-5,train
+đổi lịch đặt phòng họp,Cần hỗ trợ trong giờ làm việc.,15,15-5,train
+đổi lịch đặt phòng họp,Nhờ bộ phận phụ trách kiểm tra.,15,15-5,train
+đổi lịch đặt phòng họp,Tôi gửi yêu cầu qua hệ thống.,15,15-5,train
+đổi lịch đặt phòng họp,Mong nhận được hướng dẫn.,15,15-5,train
+đổi lịch đặt phòng họp,Vui lòng hỗ trợ khi có thể.,15,15-5,train
+đổi lịch đặt phòng họp,Nhân viên cần được hỗ trợ.,15,15-5,train
+đổi lịch đặt phòng họp,Xin kiểm tra và phản hồi.,15,15-5,train
+đăng ký phòng hội nghị,Nhờ hỗ trợ tại phòng kinh doanh.,15,15-6,train
+đăng ký phòng hội nghị,Vấn đề phát sinh hôm nay.,15,15-6,train
+đăng ký phòng hội nghị,Xin hướng dẫn giúp tôi.,15,15-6,train
+đăng ký phòng hội nghị,Cần hỗ trợ trong giờ làm việc.,15,15-6,train
+đăng ký phòng hội nghị,Nhờ bộ phận phụ trách kiểm tra.,15,15-6,train
+đăng ký phòng hội nghị,Tôi gửi yêu cầu qua hệ thống.,15,15-6,train
+đăng ký phòng hội nghị,Mong nhận được hướng dẫn.,15,15-6,train
+đăng ký phòng hội nghị,Vui lòng hỗ trợ khi có thể.,15,15-6,train
+đăng ký phòng hội nghị,Nhân viên cần được hỗ trợ.,15,15-6,train
+đăng ký phòng hội nghị,Xin kiểm tra và phản hồi.,15,15-6,train
+đặt phòng họp khách hàng,Nhờ hỗ trợ tại phòng kinh doanh.,15,15-7,validation
+đặt phòng họp khách hàng,Vấn đề phát sinh hôm nay.,15,15-7,validation
+đặt phòng họp khách hàng,Xin hướng dẫn giúp tôi.,15,15-7,validation
+đặt phòng họp khách hàng,Cần hỗ trợ trong giờ làm việc.,15,15-7,validation
+đặt phòng họp khách hàng,Nhờ bộ phận phụ trách kiểm tra.,15,15-7,validation
+đặt phòng họp khách hàng,Tôi gửi yêu cầu qua hệ thống.,15,15-7,validation
+đặt phòng họp khách hàng,Mong nhận được hướng dẫn.,15,15-7,validation
+đặt phòng họp khách hàng,Vui lòng hỗ trợ khi có thể.,15,15-7,validation
+đặt phòng họp khách hàng,Nhân viên cần được hỗ trợ.,15,15-7,validation
+đặt phòng họp khách hàng,Xin kiểm tra và phản hồi.,15,15-7,validation
+hỏi lịch phòng họp,Nhờ hỗ trợ tại phòng kinh doanh.,15,15-8,test
+hỏi lịch phòng họp,Vấn đề phát sinh hôm nay.,15,15-8,test
+hỏi lịch phòng họp,Xin hướng dẫn giúp tôi.,15,15-8,test
+hỏi lịch phòng họp,Cần hỗ trợ trong giờ làm việc.,15,15-8,test
+hỏi lịch phòng họp,Nhờ bộ phận phụ trách kiểm tra.,15,15-8,test
+hỏi lịch phòng họp,Tôi gửi yêu cầu qua hệ thống.,15,15-8,test
+hỏi lịch phòng họp,Mong nhận được hướng dẫn.,15,15-8,test
+hỏi lịch phòng họp,Vui lòng hỗ trợ khi có thể.,15,15-8,test
+hỏi lịch phòng họp,Nhân viên cần được hỗ trợ.,15,15-8,test
+hỏi lịch phòng họp,Xin kiểm tra và phản hồi.,15,15-8,test
+đặt chỗ họp nội bộ,Nhờ hỗ trợ tại phòng kinh doanh.,15,15-9,test
+đặt chỗ họp nội bộ,Vấn đề phát sinh hôm nay.,15,15-9,test
+đặt chỗ họp nội bộ,Xin hướng dẫn giúp tôi.,15,15-9,test
+đặt chỗ họp nội bộ,Cần hỗ trợ trong giờ làm việc.,15,15-9,test
+đặt chỗ họp nội bộ,Nhờ bộ phận phụ trách kiểm tra.,15,15-9,test
+đặt chỗ họp nội bộ,Tôi gửi yêu cầu qua hệ thống.,15,15-9,test
+đặt chỗ họp nội bộ,Mong nhận được hướng dẫn.,15,15-9,test
+đặt chỗ họp nội bộ,Vui lòng hỗ trợ khi có thể.,15,15-9,test
+đặt chỗ họp nội bộ,Nhân viên cần được hỗ trợ.,15,15-9,test
+đặt chỗ họp nội bộ,Xin kiểm tra và phản hồi.,15,15-9,test

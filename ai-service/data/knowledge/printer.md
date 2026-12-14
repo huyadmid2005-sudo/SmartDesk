@@ -1,0 +1,1 @@
+Khi máy in không hoạt động, kiểm tra nguồn điện, giấy, thông báo kẹt giấy và kết nối. Kiểm tra đã chọn đúng máy in. Nếu có lỗi, ghi lại mã lỗi và gửi yêu cầu hỗ trợ IT. Không tháo rời thiết bị nếu chưa được hướng dẫn.

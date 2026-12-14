@@ -1,0 +1,1 @@
+Để hỏi về nghỉ phép, gửi yêu cầu cho phòng Nhân sự, nêu loại nghỉ phép và khoảng thời gian dự kiến. Kiểm tra quy định nghỉ phép được doanh nghiệp phê duyệt. Yêu cầu hỗ trợ không thay thế quy trình phê duyệt nghỉ phép chính thức.

@@ -1,0 +1,1 @@
+Khi quên mật khẩu SmartDesk, chọn Quên mật khẩu trên trang đăng nhập, nhập email công ty và kiểm tra hộp thư. Mở liên kết đặt lại mật khẩu còn hiệu lực, thiết lập mật khẩu mới. Không gửi mật khẩu hoặc mã xác thực cho nhân viên hỗ trợ. Nếu không nhận được thư, liên hệ quản trị viên.
